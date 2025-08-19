@@ -1,0 +1,1001 @@
+customer_id,gender,senior_citizen,partner,dependents,tenure,phone_service,multiple_lines,internet_service,online_security,online_backup,device_protection,tech_support,streaming_tv,streaming_movies,contract,paperless_billing,payment_method,monthly_charges,total_charges,churn
+1,Male,0,No,No,51,No,No,Fiber optic,No internet service,Yes,Yes,No internet service,No,No,Month-to-month,No,Credit card (automatic),70.72728444232405,1443.6523729350038,No
+2,Female,0,No,Yes,47,Yes,No,Fiber optic,No,No,No,No internet service,No internet service,No,Month-to-month,Yes,Mailed check,86.50317617021314,414.7716992336519,No
+3,Male,0,No,Yes,4,Yes,Yes,Fiber optic,No,No internet service,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,98.60004920773669,4710.056694434597,No
+4,Male,1,No,Yes,7,Yes,No phone service,Fiber optic,No,Yes,No,No,No,No,Two year,No,Mailed check,91.14542418642291,2495.225179225824,No
+5,Male,0,Yes,No,35,No,No,Fiber optic,Yes,No internet service,No,Yes,No,No,Two year,Yes,Bank transfer (automatic),34.76359640802637,473.3463620017347,No
+6,Female,0,Yes,No,48,No,No,DSL,No,Yes,No,Yes,Yes,No,Two year,No,Credit card (automatic),65.60671449709238,4349.964602835129,No
+7,Male,1,No,No,11,Yes,No,Fiber optic,No internet service,No internet service,No internet service,No,Yes,Yes,Month-to-month,Yes,Electronic check,81.74473513361283,964.4420245306583,Yes
+8,Male,1,Yes,No,20,Yes,No,DSL,No internet service,No,No,No,No,No,One year,No,Bank transfer (automatic),104.85169919172824,2162.711488000562,Yes
+9,Male,1,No,No,72,No,No phone service,Fiber optic,Yes,No,No,Yes,Yes,Yes,One year,Yes,Electronic check,64.01304182738006,1440.6403197939828,No
+10,Female,0,Yes,No,19,Yes,No,No,No,No,No internet service,No,Yes,Yes,Month-to-month,No,Credit card (automatic),45.296049445762904,2844.628720105201,No
+11,Male,0,No,No,63,Yes,No phone service,Fiber optic,No,No,No,Yes,No internet service,No,Month-to-month,Yes,Credit card (automatic),88.33607948733628,416.57959826033067,No
+12,Male,0,No,Yes,38,Yes,Yes,Fiber optic,No,No internet service,Yes,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),92.42407868134126,2434.6967001572484,No
+13,Male,1,Yes,No,67,No,No,DSL,Yes,No,No,No,No,No,One year,No,Mailed check,109.54037245582556,4483.930053365348,No
+14,Male,1,Yes,Yes,59,No,No,DSL,Yes,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic),96.06825135390388,981.4493994383131,No
+15,Female,0,No,Yes,69,No,Yes,Fiber optic,No,Yes,No internet service,No,No internet service,No,Month-to-month,No,Credit card (automatic),24.82441231365417,1689.3844221536071,No
+16,Male,0,No,No,29,No,Yes,DSL,No internet service,Yes,No internet service,Yes,No,No,Month-to-month,Yes,Electronic check,112.21598792106103,3334.6248440063714,Yes
+17,Female,0,Yes,No,47,No,No phone service,Fiber optic,No,No internet service,No,No internet service,Yes,Yes,One year,Yes,Mailed check,47.30233517521221,2951.7925220598636,No
+18,Female,1,Yes,Yes,61,No,Yes,DSL,No,No,No,No,No internet service,No internet service,Two year,Yes,Mailed check,58.613244982716125,4600.3085203052415,No
+19,Female,1,No,Yes,11,Yes,No,No,No internet service,No,No,No,No,No internet service,One year,Yes,Bank transfer (automatic),83.23121858483152,979.3573532822492,Yes
+20,Male,0,Yes,No,22,No,No,Fiber optic,No,No,No,Yes,No,No,One year,No,Bank transfer (automatic),29.770410369059345,392.3065613549299,No
+21,Female,0,No,No,43,No,Yes,DSL,No internet service,No internet service,No,No,No,No,One year,No,Bank transfer (automatic),72.09845425084006,1772.3567640834124,No
+22,Male,0,No,Yes,67,Yes,No,No,No,No,No,Yes,No,No,Month-to-month,Yes,Mailed check,92.03813108663944,990.9227923692317,No
+23,Female,1,No,No,54,No,No,DSL,Yes,No,No,No,No internet service,No,Month-to-month,No,Credit card (automatic),90.19109019319428,3276.2836701545616,No
+24,Female,1,No,No,17,No,No,DSL,No internet service,No,Yes,No,No,Yes,Two year,No,Electronic check,99.42005319789288,1696.6218869295653,Yes
+25,Female,1,Yes,No,3,Yes,No,Fiber optic,No,No,No,No internet service,No internet service,Yes,Two year,No,Credit card (automatic),105.42742943863257,350.4995865845818,Yes
+26,Female,0,Yes,Yes,64,Yes,No,Fiber optic,Yes,No,No,No,No internet service,No,One year,No,Electronic check,71.63287225086414,2748.608860801469,No
+27,Female,0,Yes,Yes,16,Yes,Yes,Fiber optic,No,No internet service,No internet service,Yes,No,No internet service,Month-to-month,Yes,Credit card (automatic),71.40755386134488,1241.4524801324392,Yes
+28,Female,0,Yes,Yes,5,No,No,DSL,Yes,No,Yes,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),79.95576506375805,419.42985419958217,Yes
+29,Female,0,Yes,No,41,Yes,Yes,Fiber optic,No,No internet service,No internet service,No,No,Yes,Month-to-month,No,Electronic check,90.9896108871224,617.8259948265568,No
+30,Female,1,Yes,No,24,No,No,DSL,No internet service,Yes,No,Yes,Yes,No,Two year,No,Mailed check,78.22009007572875,4716.887165548631,No
+31,Male,1,Yes,Yes,28,No,Yes,DSL,No internet service,Yes,No,Yes,Yes,No internet service,One year,Yes,Electronic check,66.5277507828573,1921.4499297614732,Yes
+32,Male,1,No,Yes,56,No,Yes,No,No internet service,No internet service,No,No internet service,No,Yes,Two year,No,Mailed check,24.90588537462645, ,No
+33,Female,1,Yes,Yes,30,No,Yes,Fiber optic,Yes,No,No,Yes,No,Yes,One year,Yes,Credit card (automatic),30.852779055788844,1662.8854255455196,No
+34,Female,0,Yes,No,57,Yes,No,DSL,No,No,No,No internet service,Yes,No,Month-to-month,Yes,Bank transfer (automatic),72.46913414192696, ,No
+35,Female,0,No,Yes,2,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,No,Month-to-month,No,Electronic check,96.1325078548922,276.5590796975105,Yes
+36,Male,1,Yes,Yes,35,No,No,DSL,No internet service,No,No,No internet service,No internet service,Yes,Month-to-month,No,Mailed check,53.465728712450115,3365.356066828526,No
+37,Female,1,Yes,No,23,Yes,Yes,No,No,No,No,No,No,Yes,One year,Yes,Credit card (automatic),108.05626174925138,2543.949876307517,Yes
+38,Male,0,No,No,8,No,Yes,DSL,No,Yes,No,No,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),113.41464150461124,2570.337689587811,No
+39,Male,0,Yes,No,26,No,No,DSL,No,No internet service,Yes,Yes,No,No,One year,Yes,Bank transfer (automatic),41.3013084032576,3385.3800215302194,No
+40,Male,0,Yes,Yes,26,No,No,Fiber optic,No,No internet service,No,No internet service,No,No internet service,One year,Yes,Bank transfer (automatic),96.65031939509602,2550.1353300851642,Yes
+41,Male,1,Yes,No,30,Yes,No,Fiber optic,No,Yes,No internet service,No internet service,Yes,No,Month-to-month,No,Credit card (automatic),54.341011380001795,2902.588936754287,No
+42,Male,0,No,No,7,No,Yes,Fiber optic,No internet service,No internet service,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),94.59221194922738,375.12013650520555,No
+43,Female,0,Yes,Yes,67,No,No,DSL,No internet service,No internet service,No,No,No,No,Month-to-month,No,Credit card (automatic),82.60772910561319,1282.9303192493794,No
+44,Female,0,Yes,No,65,Yes,Yes,DSL,No,No,No,No,Yes,No,One year,No,Bank transfer (automatic),61.57954393695692,2880.604484789881,No
+45,Female,0,No,Yes,36,Yes,Yes,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,116.47525328318305,140.67017571783902,No
+46,Female,0,Yes,Yes,25,Yes,No,DSL,No internet service,No,Yes,No,No,No internet service,Month-to-month,No,Mailed check,93.49964382945733,1290.6890628240992,No
+47,Female,0,No,No,26,Yes,No,No,Yes,No,No,No internet service,No,No internet service,Two year,Yes,Credit card (automatic),70.78702985862265,1848.4856325959593,Yes
+48,Male,0,No,No,1,No,No,DSL,No,No,Yes,No,No,Yes,One year,Yes,Electronic check,94.46314438540483,1286.7877452961304,No
+49,Female,0,Yes,No,7,Yes,No,Fiber optic,Yes,No internet service,Yes,Yes,No,Yes,One year,Yes,Mailed check,92.78210946156824,685.6412564845872,Yes
+50,Female,0,No,No,37,No,No,Fiber optic,No,No,No,No,No,Yes,One year,No,Bank transfer (automatic),85.03233231174055,2930.7037523950025,No
+51,Male,0,No,No,13,Yes,No phone service,DSL,Yes,No,No,No,No internet service,Yes,Two year,No,Electronic check,41.048283629265875,4549.540072145416,No
+52,Female,1,Yes,No,28,Yes,Yes,Fiber optic,No,Yes,No internet service,Yes,No internet service,No,One year,Yes,Bank transfer (automatic),110.09604891158457,3100.896120681797,Yes
+53,Male,0,No,Yes,10,Yes,No,No,Yes,Yes,Yes,Yes,No internet service,No,Month-to-month,No,Mailed check,78.16348776469314,877.7211592751295,Yes
+54,Female,0,No,Yes,60,Yes,No,DSL,No,No,No,Yes,No,No internet service,Month-to-month,No,Credit card (automatic),107.30063079555649,3277.174007671643,No
+55,Male,1,Yes,No,1,Yes,Yes,No,No internet service,Yes,Yes,No,No,Yes,One year,No,Bank transfer (automatic),53.69138365914605,4567.668959707751,No
+56,Female,0,Yes,Yes,36,Yes,Yes,Fiber optic,No internet service,No,No,Yes,No,No,One year,No,Electronic check,81.9695855404297,4175.686903316239,No
+57,Female,0,Yes,No,35,No,No,DSL,No internet service,No,No internet service,No,Yes,No internet service,One year,No,Credit card (automatic),48.59275596539883,3453.533094868053,No
+58,Male,0,No,Yes,66,Yes,No,Fiber optic,No,No,No internet service,No,No internet service,No,Two year,Yes,Electronic check,111.72215451421782,1812.7242026188492,No
+59,Male,0,Yes,Yes,63,Yes,No,DSL,Yes,No,Yes,No,No,Yes,Two year,No,Mailed check,98.09959810281724,1243.4967160418316,No
+60,Male,0,No,Yes,23,Yes,Yes,Fiber optic,Yes,No,No,No internet service,Yes,Yes,Month-to-month,No,Mailed check,44.33028763446031,1150.8376057845594,No
+61,Male,0,No,No,9,Yes,Yes,Fiber optic,No internet service,No,No,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),114.87967125586596,4763.260495408592,No
+62,Male,0,No,Yes,5,No,Yes,No,No,Yes,Yes,No,No internet service,No internet service,Month-to-month,No,Electronic check,109.95909013515842,621.2986348316208,Yes
+63,Male,0,No,No,46,Yes,No,No,Yes,Yes,Yes,No internet service,Yes,No internet service,One year,No,Electronic check,85.18649476671875,3637.915298945329,No
+64,Male,0,No,Yes,15,Yes,Yes,Fiber optic,No,No,No internet service,No,Yes,No internet service,Month-to-month,No,Electronic check,107.07739702619928,1681.0992708289752,Yes
+65,Male,0,No,Yes,12,Yes,No phone service,Fiber optic,No,No internet service,No internet service,Yes,No,No internet service,Month-to-month,Yes,Electronic check,61.30444847020049,779.2503082424437,Yes
+66,Female,0,No,Yes,10,Yes,No,DSL,No,Yes,No internet service,No internet service,Yes,No,Month-to-month,No,Mailed check,74.36728884513012,754.6693712644718,Yes
+67,Female,0,Yes,Yes,3,No,No,Fiber optic,No internet service,No,No,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,54.44413060873649,3163.845468594602,No
+68,Male,0,Yes,Yes,14,Yes,No phone service,DSL,No internet service,No internet service,No,No,No,No internet service,Month-to-month,Yes,Mailed check,38.97788934312243,2122.8347647050623,No
+69,Female,1,No,No,22,No,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,92.57654434786355,2063.35562426973,Yes
+70,Female,0,No,No,17,Yes,Yes,Fiber optic,No internet service,Yes,Yes,No,No internet service,Yes,One year,No,Electronic check,103.05704220115555,1777.9408278262774,Yes
+71,Female,0,Yes,Yes,20,No,Yes,DSL,No,No internet service,Yes,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),112.83183153916974,2305.3145658635494,Yes
+72,Female,0,No,Yes,45,No,No,DSL,No,Yes,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),31.704458137676955,3383.7745669902574,No
+73,Male,0,Yes,Yes,20,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,Two year,Yes,Electronic check,98.46253909607366,2015.348760590809,Yes
+74,Female,0,Yes,Yes,16,Yes,No,Fiber optic,Yes,No internet service,No internet service,No internet service,No,No internet service,Two year,No,Mailed check,27.478325595908398,4368.427900540934,No
+75,Male,1,Yes,No,11,No,No,Fiber optic,No,No,No internet service,Yes,No,No internet service,Month-to-month,No,Electronic check,82.82065027497235,954.3679747618799,Yes
+76,Female,1,No,Yes,8,No,No phone service,Fiber optic,No internet service,No,No internet service,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),71.07763240423893,618.2188059031855,Yes
+77,Female,0,No,No,15,Yes,Yes,Fiber optic,No,No,No internet service,Yes,No internet service,No,One year,Yes,Electronic check,105.60215132774589,1682.7345781143358,Yes
+78,Female,1,Yes,Yes,34,No,No,Fiber optic,Yes,No,Yes,No,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),56.293877922533824,3386.0421957265303,No
+79,Male,0,Yes,No,16,No,No,DSL,Yes,No,No,No,No internet service,No,Month-to-month,Yes,Electronic check,70.64960962041013,1247.00643748688,No
+80,Female,0,Yes,Yes,60,No,No phone service,DSL,No internet service,No,No,Yes,No,No,Month-to-month,No,Credit card (automatic),56.09694136485402,2705.4337174090533,No
+81,Male,0,Yes,Yes,66,Yes,Yes,Fiber optic,Yes,No internet service,No,No,No,No,Month-to-month,Yes,Electronic check,98.34685514383158,2039.1690760392726,No
+82,Female,1,Yes,No,2,No,Yes,Fiber optic,No,No internet service,No internet service,No,No internet service,No internet service,One year,No,Mailed check,72.40689355944721,174.64915018418276,Yes
+83,Male,0,No,Yes,17,No,Yes,DSL,Yes,No internet service,No internet service,No internet service,Yes,No internet service,Two year,Yes,Bank transfer (automatic),101.72583128809498,1790.8660479319733,Yes
+84,Female,0,Yes,Yes,56,No,Yes,Fiber optic,Yes,No,Yes,No,No,No,One year,No,Credit card (automatic),64.6037327667529,834.0268428756084,No
+85,Male,0,No,Yes,31,Yes,No,DSL,No,No,Yes,No internet service,No,Yes,One year,No,Bank transfer (automatic),42.27741402682172,2535.6348405530766,No
+86,Male,0,Yes,No,34,Yes,No,Fiber optic,No,No internet service,No,No,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),85.34334192478002,4319.656320993061,No
+87,Female,0,No,Yes,39,No,Yes,Fiber optic,No,No internet service,No,Yes,Yes,Yes,One year,No,Mailed check,88.55768618153971,3373.908516660685,No
+88,Male,0,No,Yes,67,Yes,No,Fiber optic,Yes,No,No internet service,No,No,No,Month-to-month,No,Electronic check,88.51906070143637,4220.137776688349,No
+89,Female,0,No,No,23,No,No,No,No internet service,Yes,Yes,No,No,Yes,Month-to-month,No,Mailed check,70.87269704227245,1654.0228063762968,Yes
+90,Female,0,No,No,55,Yes,No phone service,DSL,Yes,Yes,Yes,No,No,No,One year,Yes,Electronic check,109.9122100660471,4447.3393163853325,No
+91,Female,0,No,No,27,Yes,No phone service,No,No,No,No,No,No internet service,No,Two year,No,Credit card (automatic),53.81065634291767,3790.2760925296516,No
+92,Female,0,No,Yes,6,No,No,Fiber optic,No internet service,No,Yes,No,No internet service,Yes,Month-to-month,No,Mailed check,65.46323101856787,439.44001270402543,Yes
+93,Female,0,Yes,Yes,39,Yes,No,Fiber optic,Yes,No internet service,Yes,No,No,No internet service,Two year,Yes,Mailed check,95.98069071003198,1765.3782953294458,No
+94,Female,0,No,Yes,65,Yes,Yes,Fiber optic,No internet service,No,No internet service,Yes,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),85.05549788122396,4443.907415614614,No
+95,Female,1,Yes,No,17,Yes,No,Fiber optic,Yes,Yes,No,No,No,No internet service,Month-to-month,No,Mailed check,59.486652314429215,3207.997918096422,No
+96,Female,0,No,Yes,30,No,No,Fiber optic,No,No,No,No,No,No internet service,Month-to-month,No,Electronic check,80.83842168165256,4266.605410470872,No
+97,Female,0,No,Yes,21,Yes,No,Fiber optic,No,No,Yes,No,No,No,One year,Yes,Mailed check,75.06601342239207,1596.391205184871,Yes
+98,Female,0,Yes,No,13,Yes,No phone service,DSL,No internet service,Yes,No,No,No,No,Two year,Yes,Mailed check,96.18957921879063,770.9778507685647,No
+99,Female,0,No,No,21,No,No,DSL,No,No,No internet service,No,Yes,Yes,One year,No,Credit card (automatic),29.95886483283389,1695.0690420905955,No
+100,Male,0,Yes,No,19,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Electronic check,59.67509257996017,2303.5585195071535,No
+101,Male,0,Yes,No,28,Yes,No,DSL,No internet service,No,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),77.09578833150685,2214.5012968121678,Yes
+102,Female,0,Yes,No,19,Yes,No,Fiber optic,No,No,No,No,No,No,One year,Yes,Electronic check,103.70744458190946,2578.5056177721103,No
+103,Female,0,Yes,Yes,57,Yes,No,DSL,No,No,No,No,No internet service,No,Month-to-month,No,Credit card (automatic),75.03023934359592,2752.9702325609937,No
+104,Female,0,No,No,25,Yes,No phone service,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Electronic check,89.09551201692724,4216.44353785359,No
+105,Female,0,No,Yes,31,No,No phone service,No,No,No internet service,No,No,Yes,No internet service,Two year,Yes,Electronic check,88.2582169842613,892.001168631441,No
+106,Female,0,Yes,Yes,13,No,No,No,Yes,Yes,No internet service,No internet service,No,Yes,One year,No,Mailed check,98.83254806969461,1311.3243035543967,Yes
+107,Female,0,No,No,23,Yes,No phone service,Fiber optic,Yes,No internet service,No,No,No,No,Month-to-month,No,Mailed check,33.256940334513466,4448.612027655485,No
+108,Female,0,No,No,32,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,No,Electronic check,85.97281404048842,2824.268112563735,No
+109,Female,0,Yes,No,62,Yes,No,No,No,No internet service,Yes,No,Yes,No internet service,Month-to-month,No,Electronic check,77.51340544036574,2937.779858329382,No
+110,Male,0,No,Yes,29,No,No,Fiber optic,No internet service,No internet service,No,No,No,Yes,One year,Yes,Bank transfer (automatic),69.65300206452353,2023.6159515430656,Yes
+111,Female,0,Yes,No,72,No,No,DSL,No internet service,No,No internet service,No,No internet service,No,Two year,Yes,Credit card (automatic),40.14229088228026,2767.4244431813886,No
+112,Male,0,Yes,No,54,Yes,Yes,No,No,No,No,No,No,Yes,One year,No,Mailed check,46.757154137822084,1030.494666272501,No
+113,Female,0,No,No,52,Yes,Yes,Fiber optic,No internet service,Yes,No,No,No internet service,No,Month-to-month,No,Mailed check,27.255637542916617,2756.991152119735,No
+114,Female,0,No,No,29,No,Yes,Fiber optic,No,No internet service,No internet service,Yes,No internet service,No internet service,Month-to-month,No,Mailed check,115.8184147792133,3440.2611377444678,Yes
+115,Male,1,No,No,32,Yes,Yes,DSL,Yes,No,No,No internet service,Yes,No,Two year,No,Mailed check,22.72025087154757,2851.9354859747123,No
+116,Female,1,Yes,Yes,14,No,No,DSL,No,No,No,No,No,No,Two year,Yes,Electronic check,75.31834922577295,269.79220474985016,No
+117,Male,0,Yes,Yes,50,No,Yes,No,Yes,No,No,No,No,No,One year,No,Electronic check,41.15009605797873,3992.3564395357657,No
+118,Female,0,No,Yes,28,Yes,No,Fiber optic,No,No internet service,No,No,Yes,No internet service,Month-to-month,No,Bank transfer (automatic),48.70031055091986,2012.5533721807685,No
+119,Female,1,No,No,53,No,No,DSL,No internet service,Yes,No,Yes,No,No,One year,Yes,Mailed check,111.04716261712841,810.6969350827312,No
+120,Male,0,No,No,24,Yes,No,DSL,No,No,No,Yes,No,No internet service,Two year,Yes,Mailed check,70.28168491235255,4319.473040822122,No
+121,Female,0,No,No,8,Yes,No,Fiber optic,No internet service,No,No,No,Yes,No,One year,No,Electronic check,93.2617011805364,758.919120656333,Yes
+122,Male,0,Yes,Yes,30,Yes,Yes,Fiber optic,Yes,No,No internet service,No,No internet service,No,One year,Yes,Bank transfer (automatic),79.84617582480662,4607.79857979974,No
+123,Female,0,No,No,63,Yes,No,DSL,No,No,Yes,No internet service,No,Yes,Month-to-month,Yes,Electronic check,40.167143486749566,2236.8926276908974,No
+124,Male,0,Yes,No,11,Yes,Yes,No,Yes,No,No,No,No internet service,No,Month-to-month,No,Mailed check,89.45590384898793,1020.8188222505579,Yes
+125,Male,0,Yes,No,15,Yes,No,DSL,No,No,Yes,No,No,Yes,Month-to-month,No,Mailed check,86.08167085850206,1338.9428237886511,Yes
+126,Female,0,No,Yes,13,No,No,Fiber optic,No,No internet service,No internet service,No,No internet service,No internet service,Two year,Yes,Credit card (automatic),93.99608081701146,1265.1970506633415,Yes
+127,Female,0,No,No,12,No,No,Fiber optic,No,Yes,Yes,Yes,No,No,One year,No,Credit card (automatic),92.46108241431163,3371.896363754798,No
+128,Male,0,No,Yes,31,No,No,DSL,No,No,No,Yes,Yes,No internet service,One year,Yes,Credit card (automatic),99.99481482923824,4791.667126906233,No
+129,Female,0,Yes,No,34,No,Yes,No,Yes,Yes,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),118.0917728178832,3859.702985617492,No
+130,Female,0,No,Yes,49,Yes,No,Fiber optic,Yes,Yes,No,No internet service,No,Yes,Two year,Yes,Electronic check,113.16287034134395,3039.889083047132,No
+131,Female,0,No,Yes,57,No,No,Fiber optic,No,Yes,No internet service,No,No,No internet service,Two year,No,Mailed check,93.69131986375159,4953.609135915991,No
+132,Male,1,Yes,Yes,26,No,Yes,DSL,No internet service,No,No,No,No,No,Month-to-month,No,Mailed check,89.39870698193194,1363.3670033462895,No
+133,Male,0,No,No,18,No,No,DSL,Yes,No,No,No internet service,Yes,No,Two year,Yes,Bank transfer (automatic),53.68499969353766,358.5903651517645,No
+134,Male,0,Yes,No,38,Yes,Yes,DSL,No,Yes,No,Yes,No,No internet service,Month-to-month,Yes,Mailed check,30.401725179510212,209.04778727385883,No
+135,Male,0,No,Yes,18,No,No,Fiber optic,No internet service,Yes,No,No,No,No,Month-to-month,No,Mailed check,61.34681802970694,1176.8093009037257,Yes
+136,Male,0,Yes,Yes,8,Yes,No,Fiber optic,No,No internet service,No internet service,No,No,Yes,Month-to-month,Yes,Electronic check,77.62532950885922,4159.6502054341445,No
+137,Male,0,No,No,41,No,No,No,No,Yes,No,No,No,No internet service,Two year,Yes,Credit card (automatic),115.2237285415744,3193.747660548407,No
+138,Male,0,No,No,18,Yes,No,Fiber optic,No internet service,No internet service,No,No,No internet service,Yes,Two year,No,Credit card (automatic),119.40518247474495,2208.9709441385035,Yes
+139,Male,0,Yes,Yes,69,Yes,No,No,No,Yes,Yes,No,No,No internet service,Month-to-month,No,Bank transfer (automatic),89.08076243060684,3504.981434332606,No
+140,Male,0,Yes,No,25,No,Yes,Fiber optic,No,No,Yes,No,No,Yes,One year,No,Credit card (automatic),93.45146257165595,2365.8236825621475,Yes
+141,Female,0,No,No,64,Yes,Yes,DSL,Yes,No,No,Yes,No internet service,No,One year,No,Credit card (automatic),37.676022910104926,947.2285435679139,No
+142,Male,0,Yes,No,29,Yes,Yes,DSL,No internet service,No internet service,No,No,No,Yes,Two year,Yes,Bank transfer (automatic),79.20643077549167,4627.005018867823,No
+143,Female,0,Yes,No,17,No,No,Fiber optic,No internet service,No,No,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic),62.11170012841067,1061.0692021670484,Yes
+144,Female,0,Yes,Yes,11,No,No,DSL,No,No,No,No internet service,Yes,Yes,One year,No,Credit card (automatic),69.39059939093555,2737.792598544707,No
+145,Female,0,Yes,No,65,No,No,DSL,Yes,Yes,Yes,No,No,No internet service,One year,Yes,Electronic check,71.34229336484748,1604.3392301038825,No
+146,Male,1,No,No,19,Yes,No phone service,Fiber optic,No,No,Yes,No internet service,Yes,No,Month-to-month,Yes,Bank transfer (automatic),36.39879719588705,1393.504287222379,No
+147,Male,0,No,Yes,22,Yes,Yes,No,Yes,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,95.39865628197599,2175.5299500287892,Yes
+148,Male,0,Yes,Yes,27,Yes,No,DSL,Yes,Yes,No internet service,Yes,Yes,No,One year,No,Bank transfer (automatic),80.56532718215968,1194.6228400856294,No
+149,Male,0,Yes,No,13,No,No phone service,Fiber optic,No,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Mailed check,86.22472549738073,1156.1741441337917,Yes
+150,Female,0,Yes,No,44,Yes,No phone service,No,No internet service,No internet service,No,No,No,Yes,Two year,No,Bank transfer (automatic),68.86861951261473,2059.917350040664,No
+151,Male,0,Yes,No,29,Yes,Yes,Fiber optic,No internet service,No,No,Yes,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),61.442261799984536,1870.7980662995483,Yes
+152,Male,0,No,No,15,Yes,No phone service,DSL,No,No,No,No,No,No,Two year,No,Credit card (automatic),39.07741520167197,3652.3908007764935,No
+153,Male,0,No,Yes,51,Yes,No,DSL,Yes,No,No internet service,Yes,No internet service,Yes,Month-to-month,Yes,Credit card (automatic),52.09726927755007,3430.5613883953847,No
+154,Male,0,Yes,Yes,13,Yes,No,Fiber optic,No,No internet service,No internet service,No,No internet service,Yes,Month-to-month,No,Credit card (automatic),61.93469939259066,4521.831192420465,No
+155,Male,0,Yes,Yes,49,Yes,No,Fiber optic,No,No internet service,No,No,Yes,Yes,Month-to-month,No,Electronic check,79.39374438586043,1194.0977748496907,No
+156,Female,0,Yes,No,70,Yes,No,No,No,No internet service,No,No,No,No,One year,Yes,Credit card (automatic),106.33451045230606,475.9699961962009,No
+157,Male,0,No,No,56,No,No,Fiber optic,No internet service,Yes,No internet service,No,No,No,One year,Yes,Credit card (automatic),35.91647380886539,324.5552014619943,No
+158,Female,0,Yes,No,51,No,Yes,DSL,No,No internet service,No,No,No internet service,Yes,Month-to-month,No,Bank transfer (automatic),21.508803021069493,4395.328544851373,No
+159,Male,0,No,No,3,No,No,DSL,No,No,Yes,No internet service,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),115.46572512944837,385.9028527486701,Yes
+160,Female,0,Yes,Yes,29,Yes,Yes,Fiber optic,Yes,No,No,Yes,No internet service,No internet service,One year,No,Electronic check,60.6340123244288,1830.152218022206,Yes
+161,Male,0,No,Yes,58,Yes,Yes,DSL,No,No,No internet service,No,Yes,Yes,Month-to-month,No,Mailed check,75.19012184951724,3482.8939216960976,No
+162,Male,1,Yes,No,21,No,Yes,DSL,No,Yes,No internet service,No,Yes,Yes,One year,No,Bank transfer (automatic),94.67230061266929,2082.074783189523,Yes
+163,Female,0,No,Yes,33,Yes,No,Fiber optic,Yes,No internet service,Yes,No,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),100.23605509824779,983.7259750741395,No
+164,Female,0,Yes,No,24,No,No,DSL,No,Yes,No,No,No,No,One year,No,Mailed check,117.70744485757344,2890.0939216453107,Yes
+165,Female,0,Yes,No,55,Yes,Yes,DSL,No internet service,No,No internet service,No,Yes,No,One year,No,Electronic check,113.39953666766738,376.1413396104025,No
+166,Male,0,Yes,Yes,10,Yes,Yes,Fiber optic,No,No,No,No,No,No,Two year,No,Bank transfer (automatic),31.04143946744447,2369.124747103131,No
+167,Female,0,No,No,47,No,No,DSL,Yes,No,No,No,Yes,No,One year,No,Credit card (automatic),83.45705085342361,3329.787158651047,No
+168,Male,0,Yes,No,23,No,Yes,DSL,Yes,Yes,No,No internet service,No,Yes,Month-to-month,Yes,Electronic check,87.24062935955757,3841.492947962311,No
+169,Male,0,No,Yes,21,No,No phone service,Fiber optic,No,No,No,No internet service,No internet service,No,Month-to-month,Yes,Mailed check,87.98774872230882,2296.388772935634,No
+170,Female,0,No,No,13,No,No,No,No,No internet service,Yes,No,No internet service,No,One year,No,Mailed check,46.53511716753909,3169.905995506898,No
+171,Female,0,Yes,No,33,No,No,DSL,No,No,No,Yes,No,No,One year,Yes,Credit card (automatic),53.03450917649919, ,No
+172,Male,1,Yes,Yes,24,Yes,No,Fiber optic,No,No,No internet service,No internet service,No,No internet service,Two year,Yes,Credit card (automatic),74.86768751493969,308.91357181243944,No
+173,Male,0,Yes,No,7,Yes,No phone service,Fiber optic,No,No,No,No internet service,No,Yes,One year,No,Credit card (automatic),74.25626981898156,561.1427800726215,Yes
+174,Female,0,No,Yes,17,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,One year,Yes,Electronic check,22.03104678333512,903.1914836326062,No
+175,Female,0,Yes,No,29,No,No,No,No,No internet service,No,No,No,No,Month-to-month,Yes,Mailed check,75.2507444546158,2239.0115160624523,Yes
+176,Female,1,No,Yes,12,No,No,Fiber optic,No internet service,No,Yes,No internet service,Yes,No,Month-to-month,Yes,Credit card (automatic),60.02538771360914,774.6491714174989,Yes
+177,Male,0,No,Yes,25,No,No,No,No,No,No,No,No internet service,Yes,Month-to-month,Yes,Credit card (automatic),85.6731206223462,4334.906057043476,No
+178,Male,0,Yes,Yes,21,No,No,DSL,Yes,No,No,No,No internet service,No,Month-to-month,Yes,Mailed check,34.67005758336599,796.6057164220917,No
+179,Male,1,Yes,No,12,No,No,DSL,No,No,No internet service,No,No,Yes,One year,Yes,Bank transfer (automatic),104.09248945898514,113.6447938790262,No
+180,Male,1,Yes,Yes,37,No,Yes,No,No,Yes,Yes,No internet service,No,Yes,Month-to-month,No,Electronic check,34.62214884605273,594.3972170388148,No
+181,Male,1,Yes,Yes,42,Yes,Yes,Fiber optic,No internet service,No,No,No internet service,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),109.13436048800236,1850.1126159414532,No
+182,Male,0,Yes,Yes,17,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,No,Credit card (automatic),64.9521172595703,2921.8507564569536,No
+183,Female,0,Yes,Yes,48,Yes,Yes,Fiber optic,No internet service,No,No internet service,No,No,Yes,Month-to-month,No,Electronic check,74.98052593726948,1005.4100632301682,No
+184,Male,0,No,Yes,28,Yes,No,No,No internet service,No,Yes,Yes,No,No,Month-to-month,No,Bank transfer (automatic),109.65813359639887,4019.7218248617246,No
+185,Male,1,No,No,41,Yes,No phone service,No,No,No,Yes,No internet service,Yes,Yes,One year,Yes,Mailed check,49.9913048477067,3778.8207467179554,No
+186,Male,0,No,No,47,No,No,DSL,No,No,Yes,No,No internet service,Yes,Month-to-month,Yes,Credit card (automatic),38.18269962411515,3494.524902163561,No
+187,Female,0,Yes,No,18,No,No phone service,No,No,Yes,No internet service,No internet service,No,No,One year,No,Electronic check,64.57516208194536,2462.975551161943,No
+188,Male,0,No,No,71,No,Yes,DSL,No internet service,No internet service,Yes,No,No internet service,Yes,One year,No,Electronic check,44.43672285277067,1857.8239279132274,No
+189,Male,0,No,No,13,No,No,DSL,No,No,Yes,No internet service,No internet service,No,Two year,No,Electronic check,72.78439115403171,1909.1537737758133,No
+190,Female,0,No,No,4,No,No,Fiber optic,Yes,Yes,Yes,No,No internet service,No,Month-to-month,Yes,Electronic check,63.98107031927886,314.4062849424517,Yes
+191,Male,0,No,No,24,No,Yes,DSL,No,Yes,No,No,Yes,No internet service,Month-to-month,Yes,Credit card (automatic),62.69330469462529,1519.3213112351416,Yes
+192,Male,0,No,Yes,2,Yes,Yes,DSL,Yes,No internet service,Yes,Yes,Yes,No internet service,Month-to-month,Yes,Credit card (automatic),80.7324592257726,3427.412041191953,No
+193,Male,0,Yes,No,16,No,Yes,Fiber optic,No,Yes,No,No,No,No,Month-to-month,No,Mailed check,20.02406697429023,1789.9623428460452,No
+194,Male,0,Yes,Yes,9,No,No phone service,DSL,Yes,No internet service,No,No internet service,Yes,No,Two year,Yes,Mailed check,100.54737346798248,1162.5559507965086,No
+195,Male,0,No,Yes,38,No,No phone service,DSL,No,Yes,No,No,No,Yes,One year,Yes,Mailed check,53.02123367261459,1427.7189989682627,No
+196,Female,0,No,No,54,No,No,DSL,No internet service,No internet service,No,No,No,No,One year,No,Bank transfer (automatic),52.02079841549571,942.4567121667783,No
+197,Female,0,No,Yes,56,Yes,No,Fiber optic,No,No internet service,No,Yes,No,No,Month-to-month,Yes,Mailed check,58.30628121344674,4512.762023362553,No
+198,Female,0,Yes,Yes,45,Yes,No phone service,Fiber optic,Yes,No,No internet service,No internet service,Yes,Yes,One year,No,Credit card (automatic),83.02625280840806,886.7357059946277,No
+199,Male,0,Yes,Yes,34,No,No,Fiber optic,No,Yes,No internet service,No,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),64.2060710394223, ,No
+200,Male,0,No,Yes,27,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,One year,No,Credit card (automatic),109.35937702130553,3022.5541678153804,Yes
+201,Male,0,Yes,No,27,Yes,No,Fiber optic,No,No,No,No,No,No,One year,Yes,Bank transfer (automatic),110.20425419669513,2990.0191904776875,Yes
+202,Female,0,Yes,No,7,No,Yes,No,No,No,No,No,No,No,Month-to-month,No,Mailed check,117.01644645240857,2396.6178736822853,No
+203,Male,0,No,No,36,No,Yes,DSL,Yes,No,No internet service,No,No,No,Month-to-month,Yes,Mailed check,92.9606287083864,4641.786911431314,No
+204,Male,0,Yes,No,18,No,No,DSL,No,Yes,No,No,No,No,Two year,No,Mailed check,45.0207107178383,1096.8791808613335,No
+205,Female,0,Yes,No,26,No,Yes,No,No,No,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic),103.60200505107136,2695.113819759617,Yes
+206,Male,1,No,No,28,No,No,Fiber optic,No,No,No,No internet service,No,No,Month-to-month,Yes,Credit card (automatic),77.50254562616394,672.9015180426622,No
+207,Female,0,Yes,No,70,Yes,No,No,Yes,No,No internet service,No internet service,Yes,Yes,Month-to-month,Yes,Electronic check,30.918899640351466,2263.7404117517035,No
+208,Female,1,Yes,No,44,No,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,No,Month-to-month,No,Credit card (automatic),37.81964267881261,2871.02329840187,No
+209,Female,0,No,No,21,No,No,Fiber optic,Yes,No internet service,Yes,No,No,No,One year,Yes,Mailed check,24.13081419214648,3048.0923497572016,No
+210,Male,0,Yes,No,28,No,Yes,Fiber optic,No,No,No,Yes,No,No,One year,No,Bank transfer (automatic),100.92380716746811,1859.3675446910318,No
+211,Male,0,Yes,Yes,54,Yes,No,Fiber optic,No,No,Yes,Yes,No,No,One year,No,Bank transfer (automatic),75.1704752595235,427.8614287239415,No
+212,Male,0,No,No,54,No,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,51.67486486502119,3293.8640533441308,No
+213,Male,0,No,Yes,65,No,No,Fiber optic,No internet service,Yes,Yes,No internet service,No internet service,Yes,One year,Yes,Bank transfer (automatic),32.634490202820004,2467.737709243725,No
+214,Male,0,No,Yes,21,No,No,Fiber optic,No internet service,No,No,Yes,No internet service,No,Two year,Yes,Mailed check,68.40458759603791,727.5503898544216,No
+215,Male,0,Yes,Yes,13,Yes,No phone service,No,No,No,No internet service,No,No,No internet service,Month-to-month,No,Credit card (automatic),72.52613467179387,4682.586048560193,No
+216,Male,1,No,Yes,57,No,Yes,DSL,No,No internet service,No,No internet service,Yes,No,Month-to-month,No,Bank transfer (automatic),90.19485009805054,4780.559877808044,No
+217,Female,1,Yes,No,11,No,Yes,DSL,No internet service,No,No,No internet service,No,Yes,Two year,Yes,Electronic check,81.16470075102552,955.289718329687,Yes
+218,Male,1,No,Yes,54,No,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),63.49455304073747,4227.148087562107,No
+219,Female,0,Yes,No,10,Yes,No,Fiber optic,Yes,No internet service,Yes,No,No,No internet service,Month-to-month,No,Mailed check,60.60342065943693,538.4228155468778,No
+220,Male,0,No,No,53,No,Yes,No,No internet service,No,No internet service,No,No,Yes,Month-to-month,Yes,Electronic check,56.99300045901225,4967.429542433711,No
+221,Male,1,No,Yes,14,No,Yes,DSL,No,No internet service,No,Yes,No,Yes,Month-to-month,No,Mailed check,109.27526699333053,1541.5450951241867,Yes
+222,Male,0,No,No,47,No,Yes,Fiber optic,Yes,No internet service,No,Yes,No,No,Month-to-month,No,Bank transfer (automatic),35.63172213992379,857.449523542212,No
+223,Female,0,No,Yes,18,Yes,No,Fiber optic,No,Yes,No internet service,Yes,Yes,No internet service,Month-to-month,No,Electronic check,92.38647121457292,1739.99764553344,Yes
+224,Female,0,Yes,Yes,46,No,Yes,Fiber optic,No,No,No internet service,No,No,No,One year,Yes,Electronic check,92.4970804875391,1167.3673038921363,No
+225,Female,0,No,No,13,No,Yes,No,No,No,No internet service,No internet service,No,No,Month-to-month,Yes,Bank transfer (automatic),21.56949353424465,2654.567837314478,No
+226,Female,1,No,No,37,No,No,DSL,Yes,No,No,No,No,No,Two year,No,Electronic check,48.938072360569464,683.6795227570099,No
+227,Male,0,Yes,Yes,24,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),84.14471627547098,2399.496330215648,No
+228,Female,0,No,No,2,Yes,No,No,Yes,No internet service,No,No,No,No internet service,Two year,No,Electronic check,38.59520980008047,2812.8003923445644,No
+229,Male,0,Yes,No,14,No,No,No,No,No,No,No,No,No,Two year,Yes,Electronic check,50.27105691242712,2257.323601759146,No
+230,Male,0,No,No,10,Yes,No phone service,Fiber optic,No,Yes,Yes,No,No,No,One year,No,Credit card (automatic),68.60450744832292,393.95978252563236,No
+231,Female,0,No,Yes,7,Yes,No,Fiber optic,No,Yes,No,No internet service,Yes,No internet service,Two year,No,Mailed check,78.25861658879539,634.4069114716499,Yes
+232,Female,1,No,Yes,25,Yes,No,DSL,Yes,No,Yes,Yes,Yes,No internet service,One year,No,Mailed check,30.602718995537884,2371.2670750320385,No
+233,Female,0,Yes,No,3,No,Yes,Fiber optic,Yes,Yes,No,Yes,No,No,Two year,No,Credit card (automatic),113.82353222556326,1345.0203725888355,No
+234,Female,0,No,No,17,No,No,No,No internet service,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,24.42927205820928,4611.927918304311,No
+235,Female,0,No,No,12,Yes,Yes,Fiber optic,No,No,No,No,No,No internet service,Month-to-month,No,Bank transfer (automatic),94.9742756422818,2118.0720468563677,No
+236,Female,1,No,No,54,Yes,Yes,DSL,No,No,No,No,No,No,One year,No,Credit card (automatic),27.142277109115746,4327.373191172106,No
+237,Female,0,Yes,No,5,Yes,No,DSL,Yes,Yes,No internet service,No,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),86.23660614686342,525.6567097627097,Yes
+238,Female,1,Yes,Yes,29,No,Yes,DSL,No,No,No,No,No internet service,No internet service,Two year,Yes,Mailed check,37.54112916554111,1628.4425568205982,No
+239,Male,0,No,No,43,No,Yes,DSL,No,Yes,No,No,Yes,Yes,Two year,No,Credit card (automatic),34.109779642892526,922.8377261517982,No
+240,Female,0,Yes,Yes,25,Yes,Yes,DSL,Yes,No,No internet service,No,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),32.58979765417251,2071.633399848553,No
+241,Female,0,No,No,16,Yes,Yes,Fiber optic,Yes,No,No,No,No,No,Two year,Yes,Electronic check,63.94606619007454,1089.5847553318317,Yes
+242,Male,0,No,Yes,65,Yes,Yes,DSL,No,No,No internet service,No internet service,No,No,Month-to-month,No,Credit card (automatic),71.54849093872923,2233.1222889358214,No
+243,Female,0,No,No,11,Yes,Yes,DSL,No internet service,No,Yes,No internet service,Yes,Yes,Month-to-month,No,Bank transfer (automatic),116.69452120499483,1331.8412225441737,Yes
+244,Male,0,No,Yes,16,No,No,Fiber optic,No internet service,Yes,No,No internet service,No internet service,No internet service,One year,No,Credit card (automatic),117.93957302662395,1155.4094840063258,No
+245,Male,0,No,No,47,Yes,Yes,DSL,No,No,Yes,No,Yes,No,Month-to-month,No,Credit card (automatic),45.77658868622231,3228.7880891540594,No
+246,Female,1,No,Yes,58,No,Yes,DSL,No,Yes,No,No,No internet service,No,One year,No,Mailed check,65.88413396027832,4757.011866331768,No
+247,Male,0,No,Yes,27,Yes,No,DSL,Yes,No,No internet service,No,Yes,No internet service,One year,No,Mailed check,41.6269557601908,1075.211694070455,No
+248,Male,0,Yes,Yes,22,Yes,No,DSL,No,Yes,Yes,No internet service,No,No,Month-to-month,No,Electronic check,97.14698504111041,2172.4617789750087,Yes
+249,Male,1,Yes,Yes,3,Yes,Yes,Fiber optic,No,No,No,Yes,No,No,One year,No,Mailed check,103.87404869583438,360.71465548613617,Yes
+250,Male,0,Yes,Yes,59,Yes,No phone service,DSL,Yes,No internet service,No,No,Yes,No internet service,One year,No,Mailed check,72.11020142944952,2515.696556308019,No
+251,Female,0,Yes,Yes,47,Yes,Yes,Fiber optic,No internet service,No,No,No,Yes,No,Month-to-month,Yes,Mailed check,48.56488707180552,4493.458313197807,No
+252,Male,1,Yes,No,34,No,No,No,Yes,No,No,No,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),44.83966087339381,4833.630827020958,No
+253,Female,0,Yes,Yes,37,Yes,No,Fiber optic,No,No,No,No,Yes,No internet service,Two year,Yes,Credit card (automatic),95.89344062270534,1843.1199376665547,No
+254,Male,0,Yes,No,16,Yes,No,Fiber optic,No,Yes,Yes,No,No,No,Two year,No,Mailed check,100.59500222519259,1628.5552584391128,Yes
+255,Male,0,No,No,7,Yes,No phone service,No,No,No internet service,No,No,No,No,Month-to-month,No,Bank transfer (automatic),56.99664944058695,3327.9524586055554,No
+256,Male,0,No,No,25,No,Yes,Fiber optic,No,Yes,No,No,No internet service,Yes,Month-to-month,No,Credit card (automatic),35.148271665388535,2047.9958549498974,No
+257,Male,0,No,No,11,No,Yes,DSL,Yes,No internet service,No,No,No,No,Two year,Yes,Mailed check,100.06499907125884,1135.5572545627565,Yes
+258,Female,0,No,No,55,No,Yes,Fiber optic,No internet service,No,No,No,Yes,No,One year,Yes,Mailed check,35.26832324849522,4672.033781227677,No
+259,Female,1,Yes,Yes,58,No,No,No,No,No,No internet service,No internet service,No,No,Month-to-month,No,Credit card (automatic),108.67725085424267,3960.408669097743,No
+260,Male,0,Yes,Yes,7,Yes,No,DSL,No,No,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic),93.19041990130319,616.5996015739935,No
+261,Male,0,No,Yes,57,Yes,Yes,DSL,No internet service,No,No,No,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),76.09272460442614,643.4261543451906,No
+262,Female,0,No,No,12,Yes,Yes,Fiber optic,No,No,Yes,Yes,No internet service,Yes,One year,No,Electronic check,42.442522249553306,4616.586705821492,No
+263,Male,0,Yes,Yes,10,No,No,No,Yes,Yes,No,Yes,No,Yes,Month-to-month,No,Credit card (automatic),61.03565912983441,682.1496437817938,Yes
+264,Male,0,No,Yes,23,Yes,No,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,91.5222767870908,2126.75466321651,Yes
+265,Male,0,No,Yes,7,Yes,No,Fiber optic,Yes,No,Yes,No,No internet service,Yes,Month-to-month,No,Bank transfer (automatic),79.04037256539061,1172.453322374838,No
+266,Female,0,No,Yes,51,No,Yes,DSL,Yes,No internet service,No,No,No internet service,Yes,Two year,Yes,Mailed check,26.008515722273145,224.1674465710124,No
+267,Female,0,No,Yes,23,No,Yes,Fiber optic,No,No,No,Yes,No internet service,Yes,One year,Yes,Electronic check,109.30261371753204,2540.366829070603,Yes
+268,Female,1,Yes,No,8,No,No,DSL,No internet service,Yes,No,No internet service,No internet service,No,One year,Yes,Bank transfer (automatic),66.54389706003232,1898.9344132138322,No
+269,Male,0,No,Yes,72,Yes,No,DSL,Yes,No,Yes,No,No,No internet service,One year,No,Bank transfer (automatic),112.65317740991033,434.06283586235514,No
+270,Male,1,No,No,2,Yes,Yes,No,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,62.671131084696,200.27508774017687,Yes
+271,Female,0,Yes,No,16,No,No phone service,Fiber optic,Yes,Yes,Yes,No,No,No,Two year,Yes,Credit card (automatic),117.36994103329624,1895.702650115462,Yes
+272,Female,1,Yes,No,4,Yes,No,Fiber optic,No,No,No internet service,No internet service,No,No,Month-to-month,No,Bank transfer (automatic),30.39955703133356,1898.6694313160922,No
+273,Female,0,No,No,67,No,No,Fiber optic,No,No internet service,Yes,No,No,Yes,Two year,No,Electronic check,96.96161773547716,3727.246474805836,No
+274,Female,0,Yes,No,17,No,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,85.44958098035934,1477.2316353134465,Yes
+275,Male,0,No,Yes,29,Yes,No phone service,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),104.04925084157469,2179.6310918403065,No
+276,Female,0,No,Yes,10,No,Yes,DSL,No,No,No internet service,Yes,No,No,One year,No,Credit card (automatic),77.39372952308227,775.6920515130877,Yes
+277,Male,0,Yes,Yes,44,No,Yes,Fiber optic,No internet service,No,Yes,No,No,Yes,One year,Yes,Credit card (automatic),86.77947928065699,2183.97711236041,No
+278,Female,0,No,No,4,No,Yes,DSL,No,No,No,Yes,Yes,No internet service,Two year,No,Bank transfer (automatic),86.57818035439772,4841.043867175372,No
+279,Male,0,No,Yes,9,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,One year,Yes,Credit card (automatic),90.0159692073135,3422.9649471902662,No
+280,Female,0,No,Yes,5,No,No,No,No internet service,Yes,No,Yes,No internet service,No,Month-to-month,No,Bank transfer (automatic),87.37638346297746,1610.288743447445,No
+281,Female,0,No,No,56,No,Yes,No,Yes,No internet service,No,No internet service,No internet service,No internet service,Two year,No,Mailed check,58.69083576843491,3682.606357517548,No
+282,Female,0,Yes,No,18,No,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,91.90928169851657,1726.3722305268088,Yes
+283,Female,0,Yes,No,12,No,Yes,DSL,No internet service,No,No internet service,Yes,No,No,Two year,Yes,Credit card (automatic),108.07285127058216,1358.6645718036293,Yes
+284,Male,0,No,No,32,No,Yes,Fiber optic,Yes,No,Yes,No,Yes,No,One year,No,Mailed check,53.25734918766236,2403.033769405463,No
+285,Female,0,Yes,Yes,28,No,No,No,No,No,Yes,No,No,No,Month-to-month,No,Electronic check,114.48890262149536,3767.5681027351498,No
+286,Male,1,No,No,8,No,No,DSL,Yes,Yes,No internet service,No,No,Yes,Month-to-month,No,Electronic check,88.48530370611826,777.3209749001002,Yes
+287,Male,0,No,No,17,Yes,No,No,No,No,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),54.90825382652372,4352.412003134347,No
+288,Male,0,No,Yes,59,Yes,No,DSL,No,No,No internet service,Yes,No internet service,No,Month-to-month,No,Credit card (automatic),33.209840172874024,1965.4158852344112,No
+289,Male,0,No,Yes,71,No,No phone service,No,No,No internet service,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),32.661982904502366,1781.7031762583222,No
+290,Female,1,No,No,57,Yes,Yes,No,No,No internet service,No,No,Yes,No,Month-to-month,No,Mailed check,101.54294940115683,4991.30737362317,No
+291,Male,0,Yes,Yes,26,Yes,Yes,No,No,No,Yes,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),111.83683147501229,2438.236513800824,No
+292,Male,0,No,No,27,No,No,DSL,No,No internet service,Yes,No,No,No,One year,No,Bank transfer (automatic),98.70634059518352,2686.5039722652864,Yes
+293,Male,0,Yes,No,10,Yes,No phone service,DSL,Yes,No,No,No,No,No,Two year,No,Credit card (automatic),117.66157189925599,4034.6908774966164,No
+294,Female,0,Yes,Yes,45,No,No phone service,Fiber optic,No internet service,Yes,No internet service,No,No internet service,No,Month-to-month,No,Credit card (automatic),41.63289701662707,4635.528218640938,No
+295,Female,0,No,Yes,11,No,Yes,DSL,Yes,No internet service,No internet service,No,No,No,Month-to-month,Yes,Bank transfer (automatic),34.07999122096905,470.23051952900306,No
+296,Female,1,No,No,53,No,No,DSL,No internet service,No,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),72.07037820396135,1392.5403683128695,No
+297,Female,1,No,No,72,No,No,Fiber optic,No,No,Yes,No internet service,No,Yes,One year,Yes,Mailed check,102.9037614742618,3850.353053154848,No
+298,Male,0,No,No,26,No,No,Fiber optic,No,No,Yes,Yes,No,Yes,Two year,No,Electronic check,89.9948632720116,2408.604084145089,Yes
+299,Male,0,No,Yes,3,Yes,No,Fiber optic,No,No,No internet service,Yes,No,No,One year,Yes,Electronic check,97.87633539846955,353.2666679647343,Yes
+300,Female,1,Yes,No,65,No,No,Fiber optic,No,No internet service,No,Yes,No,Yes,Two year,Yes,Credit card (automatic),80.22459292053227,872.765744257692,No
+301,Male,0,No,No,27,Yes,Yes,DSL,No,Yes,Yes,Yes,No,No,One year,No,Electronic check,68.28185491179819,1880.2223805407514,Yes
+302,Male,0,No,No,47,No,No,No,Yes,No,Yes,Yes,Yes,No,One year,No,Credit card (automatic),56.508163323377694,2630.6037242978355,No
+303,Male,0,Yes,No,52,No,Yes,DSL,No,No,No,No,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),65.80238205335893,1422.0477551393749,No
+304,Female,0,Yes,No,54,No,No,Fiber optic,Yes,No,No internet service,No,No,No,Two year,Yes,Mailed check,95.23614423973922,1090.8998238586396,No
+305,Female,0,No,Yes,60,Yes,Yes,Fiber optic,Yes,No,No,No internet service,Yes,Yes,Two year,Yes,Electronic check,99.27004505613186,484.3924760614808,No
+306,Male,0,Yes,No,20,No,Yes,No,No,Yes,Yes,Yes,Yes,No,One year,Yes,Bank transfer (automatic),62.319803170685994,1290.1786445771604,Yes
+307,Female,1,No,No,47,No,No,DSL,Yes,Yes,No,No,Yes,No internet service,Two year,Yes,Mailed check,112.98010863077228,3855.8954243352664,No
+308,Female,1,Yes,No,31,No,No,Fiber optic,No,No,No,No internet service,No,No,Month-to-month,Yes,Electronic check,106.74231218347286,3607.9569438943417,No
+309,Female,0,Yes,No,46,No,No,Fiber optic,Yes,No internet service,Yes,No internet service,Yes,No,Two year,Yes,Electronic check,21.820530310319857,276.8767375261224,No
+310,Female,0,No,Yes,24,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,No internet service,Month-to-month,No,Mailed check,68.21408434184356,1693.9300745315863,Yes
+311,Female,1,Yes,Yes,5,No,No,Fiber optic,Yes,No,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),69.60971064070674,2824.2539663269454,No
+312,Male,1,Yes,Yes,52,Yes,Yes,No,No internet service,No,Yes,No internet service,No,Yes,Month-to-month,No,Bank transfer (automatic),66.09555141131827,1647.007828972027,No
+313,Female,0,Yes,No,54,No,No phone service,No,Yes,No internet service,Yes,No,Yes,No,Two year,No,Electronic check,90.83908550348353,4125.085533263677,No
+314,Male,1,Yes,No,33,Yes,Yes,DSL,No,No internet service,No,Yes,No,Yes,Two year,No,Mailed check,28.971137605303404,3935.6970729276272,No
+315,Male,1,Yes,Yes,50,Yes,Yes,DSL,Yes,No,No,No internet service,No,No,Two year,Yes,Bank transfer (automatic),84.48553066971266,4463.323761892642,No
+316,Female,0,Yes,Yes,38,No,Yes,DSL,No internet service,Yes,No,No,No internet service,No,Two year,Yes,Mailed check,81.63699311345823,2836.5095959503237,No
+317,Male,0,No,Yes,3,No,No,Fiber optic,Yes,No,No,Yes,No,No,Month-to-month,No,Mailed check,77.15028867983573,280.7800836482628,Yes
+318,Male,0,No,No,15,Yes,No,DSL,No internet service,No,No,No,Yes,No,Two year,Yes,Electronic check,74.23939642683995,3050.020246115343,No
+319,Male,0,Yes,No,61,No,Yes,DSL,No,No,No,No,No,No,Two year,Yes,Mailed check,42.220720699598196,491.2265647400161,No
+320,Female,0,No,Yes,21,No,No,No,Yes,No,Yes,No internet service,No,No,One year,No,Mailed check,34.69230271006063,97.45078782026468,No
+321,Female,1,No,Yes,46,No,No,No,No internet service,No internet service,No internet service,Yes,Yes,No internet service,Month-to-month,Yes,Credit card (automatic),77.31349346540705,134.61292459575907,No
+322,Male,0,No,Yes,6,Yes,No,DSL,No,Yes,Yes,No internet service,No internet service,No,One year,No,Mailed check,75.20136374688641,515.3909890782556,Yes
+323,Female,0,Yes,No,6,No,No,DSL,No,No internet service,No,No,No,No internet service,Two year,No,Bank transfer (automatic),43.693334917174504,1178.9840908101633,No
+324,Female,0,No,No,2,No,No,Fiber optic,No,No,No,No,No internet service,Yes,Two year,No,Electronic check,96.91052097963882,211.91899971987715,Yes
+325,Female,0,Yes,No,62,No,No,DSL,No internet service,No,No,Yes,No,No,Two year,No,Electronic check,45.65732259900467,3095.863777309944,No
+326,Female,1,No,Yes,62,Yes,No,Fiber optic,No,No,No internet service,No,No,Yes,Two year,Yes,Mailed check,46.645982164649475,4975.720460935247,No
+327,Male,0,Yes,Yes,3,No,Yes,Fiber optic,No,No,No,No internet service,No,Yes,Two year,No,Mailed check,87.35336544805446,316.1310918357831,Yes
+328,Male,0,Yes,No,13,Yes,Yes,No,No,No,No internet service,No,No,No internet service,One year,Yes,Bank transfer (automatic),90.18555106506201,2754.786049858997,No
+329,Female,0,No,Yes,3,No,Yes,Fiber optic,No,No internet service,No internet service,Yes,No,No internet service,One year,Yes,Credit card (automatic),23.880452403094516, ,No
+330,Female,0,No,No,6,Yes,Yes,Fiber optic,No internet service,No internet service,No internet service,No,No internet service,Yes,Month-to-month,Yes,Electronic check,115.71241956855602,4674.470383307088,No
+331,Male,0,Yes,Yes,17,No,No,Fiber optic,No,No internet service,No internet service,No,No,Yes,One year,Yes,Credit card (automatic),62.328718861610824,1104.6161689338383,Yes
+332,Male,0,No,Yes,44,No,No phone service,DSL,Yes,Yes,No internet service,Yes,No internet service,Yes,One year,No,Bank transfer (automatic),108.12531819445597,4397.782109214723,No
+333,Female,0,No,Yes,9,Yes,No phone service,Fiber optic,No internet service,No internet service,No,No,No internet service,No internet service,Two year,No,Electronic check,62.09195437902154,604.9296388125936,Yes
+334,Male,0,No,Yes,4,Yes,No,Fiber optic,Yes,No,No,No,No internet service,Yes,Month-to-month,No,Bank transfer (automatic),65.43528012723995,308.67932556721934,Yes
+335,Female,0,Yes,No,11,Yes,Yes,DSL,No,Yes,Yes,No,No,Yes,Month-to-month,No,Mailed check,33.69968286189675,1086.4376005565748,No
+336,Female,0,Yes,Yes,22,No,No,DSL,No,Yes,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),81.18486944405196,1874.2143241513747,Yes
+337,Male,1,No,No,70,No,No,DSL,No,Yes,No internet service,Yes,Yes,No,One year,Yes,Mailed check,82.86321599028497,1002.7530587479881,No
+338,Male,0,No,No,41,No,No,No,Yes,Yes,No,No,No,No internet service,One year,No,Credit card (automatic),105.77589578071112,1358.0863953557955,No
+339,Female,0,No,No,16,No,No,DSL,No,No,No internet service,No,Yes,Yes,Month-to-month,Yes,Electronic check,75.08953757695697,4182.585488899911,No
+340,Female,0,Yes,Yes,68,Yes,Yes,DSL,No,No internet service,No internet service,No,Yes,No,Month-to-month,Yes,Electronic check,61.07093959033382,3213.2108628561523,No
+341,Male,0,Yes,No,48,No,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,No,Credit card (automatic),103.82911938541139,2059.104360744259,No
+342,Female,0,No,No,23,No,Yes,Fiber optic,No internet service,No,Yes,No,No internet service,No,Month-to-month,Yes,Mailed check,60.370977057823765,1470.3952164436082,Yes
+343,Male,0,No,No,64,No,No,DSL,No,No internet service,No,No internet service,No internet service,No,Month-to-month,Yes,Electronic check,84.51032051579332,2351.06455929139,No
+344,Female,1,No,Yes,59,No,No,No,Yes,No,Yes,No,No,Yes,Month-to-month,No,Bank transfer (automatic),107.43870373028095,4850.311857731314,No
+345,Male,0,No,Yes,62,No,Yes,No,Yes,No internet service,No,No,No,Yes,Month-to-month,No,Mailed check,79.87351128290642,1023.1052684087581,No
+346,Male,0,No,No,2,No,No phone service,Fiber optic,No internet service,No,No internet service,No,No,No internet service,Month-to-month,No,Electronic check,89.63923592580842,242.23546796867052,Yes
+347,Male,0,No,Yes,18,No,Yes,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),88.81671175489188,118.41991028259868,No
+348,Female,1,Yes,No,19,Yes,Yes,DSL,No,No,No,No,No,No,Two year,No,Bank transfer (automatic),90.47869868402653,2749.2508517104993,No
+349,Female,0,No,No,55,No,Yes,DSL,No,No,Yes,Yes,No,No,Month-to-month,No,Electronic check,52.10134439286336,2144.1093517454733,No
+350,Male,0,Yes,Yes,26,No,Yes,Fiber optic,No,Yes,No,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic),77.56613962717122,2649.1848350862974,No
+351,Female,0,No,No,6,No,No,DSL,Yes,No,No,No,No,No,Month-to-month,No,Credit card (automatic),79.41355839737955,2789.55191814111,No
+352,Male,0,No,Yes,4,No,Yes,DSL,No,No,No,Yes,No,No internet service,Month-to-month,Yes,Electronic check,51.5071626713232,1975.7052026351691,No
+353,Male,0,Yes,Yes,29,Yes,No,Fiber optic,No,No internet service,Yes,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),54.98523677036637,4991.079342086171,No
+354,Female,1,Yes,No,59,Yes,Yes,DSL,No internet service,No,No,No,No internet service,Yes,Month-to-month,No,Credit card (automatic),96.22467650167147,4883.710591988098,No
+355,Female,0,Yes,Yes,24,Yes,Yes,No,Yes,Yes,No,Yes,Yes,No,One year,Yes,Credit card (automatic),81.64017985855816,2031.0130101656325,Yes
+356,Male,0,Yes,Yes,43,Yes,Yes,DSL,No,No,No internet service,No,No,No,One year,Yes,Credit card (automatic),34.92111479631686,4896.47098451411,No
+357,Female,0,No,No,66,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,No,One year,No,Mailed check,103.76369886828724,3975.411373908523,No
+358,Female,0,Yes,No,34,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,No,One year,No,Credit card (automatic),108.31142870743197,4943.522871180343,No
+359,Male,0,No,Yes,8,No,Yes,Fiber optic,No,No internet service,Yes,No,No,Yes,Month-to-month,No,Electronic check,66.6141147957814,4467.183115111952,No
+360,Male,0,Yes,Yes,13,Yes,Yes,DSL,Yes,No,No,Yes,Yes,No,Two year,Yes,Electronic check,40.8907432022927,2108.8665533104845,No
+361,Female,0,No,No,28,Yes,Yes,Fiber optic,Yes,Yes,No,No internet service,No,No,Month-to-month,Yes,Mailed check,93.32647814644957,2617.421651707399,Yes
+362,Male,0,No,Yes,65,No,Yes,No,No,No,No,No,No,No,One year,No,Mailed check,108.22695645195763,4564.735833371848,No
+363,Male,0,No,Yes,43,Yes,No,Fiber optic,No,No,No,Yes,No,No,Month-to-month,No,Electronic check,44.43817463418385,3577.4000642561077,No
+364,Female,0,No,Yes,39,No,No,Fiber optic,No,No internet service,No,Yes,No,Yes,Two year,No,Mailed check,29.55937363026974,2142.7725857997393,No
+365,Male,0,No,Yes,59,No,No,Fiber optic,Yes,Yes,No,No,Yes,No,One year,Yes,Credit card (automatic),64.06536075491067,375.661697981305,No
+366,Male,0,No,Yes,9,Yes,Yes,Fiber optic,Yes,No,No,Yes,No,No internet service,Month-to-month,No,Bank transfer (automatic),103.24951368496805,1003.6447951026794,Yes
+367,Female,0,Yes,Yes,9,No,No,Fiber optic,Yes,No,Yes,No,Yes,No,One year,Yes,Bank transfer (automatic),37.538858521994406,4766.077221976028,No
+368,Female,0,No,Yes,37,Yes,No,No,Yes,Yes,No,No,No internet service,No,Month-to-month,No,Bank transfer (automatic),71.3212658431748,1844.1931381381355,No
+369,Male,1,Yes,No,36,Yes,No,DSL,No,No,No,No internet service,No internet service,No,One year,Yes,Electronic check,62.54154942725167,801.9349523952511,No
+370,Male,1,Yes,No,28,No,Yes,Fiber optic,No internet service,No,No internet service,No,No,No internet service,One year,Yes,Mailed check,109.05511487694656,1666.194005379251,No
+371,Female,0,No,No,42,No,No,Fiber optic,No,No internet service,No,No,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),62.95666328071286,2933.980672982319,No
+372,Female,0,Yes,No,43,Yes,No phone service,Fiber optic,No,No internet service,Yes,No internet service,No,No,Month-to-month,Yes,Credit card (automatic),73.37763937350377,1618.798566247069,No
+373,Female,0,No,No,42,No,No,No,Yes,No,Yes,Yes,No internet service,Yes,Month-to-month,Yes,Credit card (automatic),115.52861960018222,3072.562714471952,No
+374,Female,0,Yes,Yes,66,No,No phone service,No,No,No,No internet service,No internet service,No,No internet service,One year,No,Credit card (automatic),49.96917658745646,4835.918549610921,No
+375,Male,0,No,Yes,14,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,No,Month-to-month,No,Mailed check,75.05836892879127, ,Yes
+376,Female,0,Yes,Yes,72,Yes,No,DSL,No internet service,No internet service,Yes,No,No internet service,No,One year,Yes,Bank transfer (automatic),99.95950799420427,1845.1638631138273,No
+377,Female,0,No,Yes,48,No,No,DSL,No,No internet service,Yes,No internet service,Yes,No internet service,Two year,Yes,Credit card (automatic),47.75389861439687,4681.9772087840975,No
+378,Male,0,No,No,22,Yes,Yes,Fiber optic,No internet service,No internet service,No,No,Yes,No,Month-to-month,Yes,Mailed check,103.1865870073205,2849.8945800706624,No
+379,Female,0,No,Yes,27,Yes,Yes,No,No internet service,No,Yes,No,Yes,Yes,Two year,No,Credit card (automatic),29.553560936164494,685.443372736205,No
+380,Male,0,No,Yes,67,Yes,No,DSL,No,No,No,No,No,No internet service,One year,Yes,Bank transfer (automatic),31.12612473094684,2519.9559757091197,No
+381,Female,0,Yes,No,13,Yes,Yes,DSL,No,No internet service,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),110.13233741627718,3285.5004023047472,No
+382,Female,0,No,Yes,45,Yes,No phone service,DSL,Yes,No,No internet service,No,No,No,Month-to-month,No,Bank transfer (automatic),74.08122824824352,4199.359110792856,No
+383,Female,0,Yes,Yes,10,Yes,Yes,No,No,No,Yes,Yes,No internet service,Yes,One year,No,Bank transfer (automatic),91.88142666942387,4685.560094202854,No
+384,Male,0,Yes,No,9,Yes,Yes,DSL,No internet service,No,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic),42.52888918625443,1621.2098618961068,No
+385,Male,0,Yes,Yes,54,No,No,Fiber optic,Yes,Yes,No,No,No internet service,Yes,Month-to-month,No,Credit card (automatic),36.627436838210826,819.7862021912321,No
+386,Female,0,No,Yes,27,Yes,No,Fiber optic,No internet service,Yes,No,No,No internet service,No,Month-to-month,No,Bank transfer (automatic),103.49542622326402,415.45177885971793,No
+387,Male,0,Yes,Yes,26,No,No,No,No,No,No,No internet service,Yes,No,One year,Yes,Credit card (automatic),69.42501885773459,1836.825246755912,Yes
+388,Male,0,Yes,Yes,1,No,No,Fiber optic,No internet service,No,No internet service,No,No,No internet service,One year,Yes,Bank transfer (automatic),65.50326191219943,3986.033350941388,No
+389,Male,0,Yes,Yes,32,No,Yes,Fiber optic,No internet service,No internet service,Yes,Yes,No internet service,No,One year,Yes,Credit card (automatic),22.797189727535898,2076.396978294426,No
+390,Male,0,No,No,71,Yes,No,DSL,No,Yes,No internet service,No,No,No,Month-to-month,No,Bank transfer (automatic),58.58807341929664,2009.8307655094636,No
+391,Male,0,No,No,67,Yes,No,Fiber optic,No,Yes,No,No,No,No,Two year,No,Credit card (automatic),97.04378081249784,4773.473306690428,No
+392,Male,1,Yes,No,20,No,No,Fiber optic,No,Yes,Yes,Yes,No,No,Two year,No,Bank transfer (automatic),102.12751772861694,4587.57255914762,No
+393,Female,1,No,No,35,Yes,No,No,No internet service,Yes,No internet service,Yes,No,Yes,Month-to-month,Yes,Mailed check,89.87547888825418,1204.666214489364,No
+394,Female,0,No,No,17,No,No,DSL,No internet service,Yes,No,No internet service,Yes,No internet service,Month-to-month,No,Credit card (automatic),89.21797335437422,3914.997856361546,No
+395,Male,0,Yes,No,11,Yes,No,DSL,No,No,Yes,No internet service,No,No,Two year,No,Mailed check,76.68321335780325,857.4930435296501,Yes
+396,Female,0,Yes,Yes,45,Yes,Yes,DSL,No,No,Yes,No,Yes,Yes,Two year,No,Credit card (automatic),73.8329329259823,813.4025586422175,No
+397,Female,0,No,No,53,No,No,Fiber optic,No,No,Yes,No,No,Yes,One year,Yes,Credit card (automatic),94.26317468131435,1816.0166830784738,No
+398,Female,1,Yes,No,68,No,No,No,No internet service,No internet service,No,No internet service,No internet service,No,Two year,No,Credit card (automatic),44.73017988277228,928.4910594720383,No
+399,Female,0,No,Yes,65,No,Yes,DSL,No,No,Yes,No internet service,No,Yes,One year,No,Electronic check,43.1517068246056,1511.022392168101,No
+400,Male,0,No,Yes,1,Yes,No phone service,Fiber optic,No internet service,Yes,Yes,No,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),114.99248239140546,3095.7408200780906,No
+401,Female,0,No,No,58,No,Yes,DSL,No,Yes,Yes,No internet service,No,No,One year,No,Mailed check,22.768988675877537,1907.5640816650264,No
+402,Female,0,No,Yes,26,Yes,Yes,DSL,Yes,No internet service,No,No internet service,No,No internet service,One year,No,Mailed check,33.94654636651815,2000.594623187493,No
+403,Male,0,No,No,20,Yes,No,Fiber optic,No,No,No internet service,No internet service,No,No,Two year,No,Credit card (automatic),77.03324262012481,2721.2540984550897,No
+404,Male,0,No,Yes,10,Yes,No phone service,DSL,No,No internet service,No,No internet service,No internet service,Yes,Month-to-month,Yes,Mailed check,93.78348386983485,481.75948726652763,No
+405,Female,0,Yes,No,59,No,No,Fiber optic,Yes,No internet service,Yes,No,No,Yes,One year,No,Mailed check,73.78910829850118,3707.0465847546034,No
+406,Female,1,Yes,Yes,41,No,No phone service,Fiber optic,Yes,No internet service,No internet service,No,Yes,No,One year,No,Mailed check,55.506399616488416,2038.4621903960333,No
+407,Female,1,No,Yes,5,No,No,Fiber optic,No,No internet service,No,No,No internet service,Yes,Month-to-month,Yes,Mailed check,117.79761193529676,2427.965586601485,No
+408,Female,0,No,No,65,Yes,No,DSL,Yes,No,No internet service,No,No,No,Month-to-month,Yes,Electronic check,90.38526851328459,4872.783657830427,No
+409,Female,0,No,No,2,Yes,No,No,No,No,No,No,Yes,Yes,Two year,No,Credit card (automatic),60.105790917114334,127.73246086942785,Yes
+410,Female,0,Yes,No,22,No,No,Fiber optic,No,No internet service,No,No internet service,No,No internet service,Month-to-month,Yes,Mailed check,24.024687418820406,3258.683733070931,No
+411,Male,0,No,No,41,Yes,Yes,Fiber optic,No internet service,No,No,No,No internet service,No,One year,No,Electronic check,43.59201104733837,1992.8963706142629,No
+412,Female,0,Yes,No,68,Yes,No,DSL,No,Yes,Yes,No,No,Yes,Two year,Yes,Electronic check,57.417109359158005,4476.6994574842065,No
+413,Female,0,No,Yes,21,No,No,DSL,No internet service,No,No,No,No,No internet service,Month-to-month,No,Credit card (automatic),67.20077733154685,1415.704892512156,Yes
+414,Male,0,No,No,11,No,No,DSL,No,No,No internet service,No,No internet service,Yes,Two year,No,Bank transfer (automatic),27.28992727091472,1246.0401452238025,No
+415,Male,0,Yes,No,2,No,Yes,DSL,No,No internet service,No internet service,No,No,No,One year,No,Bank transfer (automatic),105.04982182118006,226.2792611313842,Yes
+416,Male,0,Yes,Yes,51,Yes,No,Fiber optic,No,No,No internet service,Yes,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),73.36356312370427,372.6013796911747,No
+417,Male,0,No,Yes,21,Yes,Yes,No,No,No,No,No,Yes,No,Month-to-month,Yes,Mailed check,89.57452483567053,4817.767678172956,No
+418,Female,1,No,No,26,Yes,No,Fiber optic,No,No internet service,Yes,Yes,Yes,No,Two year,No,Credit card (automatic),97.4020922965081,1777.5010346700797,No
+419,Female,0,No,Yes,19,Yes,Yes,DSL,Yes,No internet service,Yes,Yes,No,No,Month-to-month,No,Bank transfer (automatic),24.293615486771706,4167.621724294597,No
+420,Female,0,Yes,Yes,60,Yes,No,Fiber optic,No,No,No,No,No internet service,Yes,Month-to-month,No,Mailed check,62.798617221259114,1626.2352620826841,No
+421,Female,1,Yes,No,71,No,No,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),32.221158358536734,3182.2151689245165,No
+422,Female,0,Yes,Yes,27,Yes,No,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Yes,Mailed check,73.36841054401711,1983.961464168236,Yes
+423,Female,1,Yes,Yes,5,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),119.65797802824233,671.5541143854637,Yes
+424,Male,0,Yes,No,26,Yes,No,Fiber optic,No,Yes,No,Yes,No,Yes,Two year,No,Bank transfer (automatic),69.82116867122437,843.8112540292916,No
+425,Female,0,Yes,No,7,No,No,No,No,No,No,No,Yes,Yes,Two year,Yes,Electronic check,70.06989128188854,515.3506508753937,Yes
+426,Male,0,No,Yes,22,No,Yes,DSL,Yes,No,No internet service,No,Yes,No internet service,Month-to-month,Yes,Electronic check,107.32630293392961,2398.052707239652,Yes
+427,Male,0,No,Yes,21,No,Yes,Fiber optic,No,No,No,No internet service,Yes,No internet service,Month-to-month,Yes,Credit card (automatic),83.67208451363919,2199.9773156590445,No
+428,Female,0,Yes,No,4,Yes,No,No,No,No,No,No,No,No,One year,No,Mailed check,108.54073229335307,1709.1564896329046,No
+429,Male,0,No,Yes,23,No,No,Fiber optic,No internet service,Yes,No,No,No,No internet service,Month-to-month,No,Mailed check,87.84686165046233,1712.99827856779,No
+430,Female,0,No,Yes,15,No,No,Fiber optic,No internet service,No,No internet service,No,Yes,No,Two year,Yes,Bank transfer (automatic),101.88549607630752,2735.6385566942263,No
+431,Male,0,Yes,Yes,8,No,Yes,No,No,No,No,No,No internet service,Yes,Two year,Yes,Bank transfer (automatic),76.37783009841266,1000.2218451596053,No
+432,Female,1,No,No,41,Yes,No,DSL,No,No,No internet service,No,Yes,Yes,Two year,No,Credit card (automatic),72.52182516309006,2710.1073549051553,No
+433,Male,1,Yes,Yes,19,No,Yes,No,No,Yes,No internet service,No internet service,No,Yes,Month-to-month,No,Electronic check,92.40972427723847,1430.8789141315895,No
+434,Female,0,Yes,Yes,46,Yes,No,DSL,No,No,No internet service,No,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),21.96893119757511,1480.465375996908,No
+435,Female,0,No,No,28,Yes,No,Fiber optic,Yes,No internet service,No,No,No,No,Month-to-month,Yes,Mailed check,89.03775716314235,3706.8027437263327,No
+436,Female,0,Yes,Yes,4,No,Yes,No,No,No,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic),102.30266830953207,491.4822946197165,Yes
+437,Female,0,Yes,Yes,15,Yes,Yes,DSL,No,Yes,Yes,No internet service,Yes,Yes,Month-to-month,Yes,Electronic check,91.39420798267541,1935.6815252353451,No
+438,Female,1,Yes,No,14,No,No,Fiber optic,Yes,No,Yes,No,No,No,Two year,No,Mailed check,79.32792856897845,1122.0567496181575,Yes
+439,Male,0,Yes,No,1,Yes,No,DSL,No,No internet service,Yes,Yes,No,No,Two year,No,Electronic check,57.78856407727239,2451.295191604955,No
+440,Male,0,Yes,No,67,No,Yes,No,No,Yes,Yes,No,No internet service,No internet service,Two year,No,Credit card (automatic),100.9581302271286,3361.6045724112164,No
+441,Male,0,Yes,No,2,No,No phone service,No,No,No,No,No,Yes,Yes,Two year,No,Credit card (automatic),79.84434861395792,243.2481002515371,Yes
+442,Female,0,Yes,Yes,27,No,Yes,Fiber optic,Yes,No,No,No internet service,No,No,Month-to-month,No,Electronic check,57.016335563637725,1105.0286663169525,No
+443,Male,0,Yes,Yes,40,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,One year,Yes,Mailed check,104.1194055876908,4430.1205607042275,No
+444,Female,1,No,No,63,No,Yes,No,No,No internet service,Yes,Yes,No internet service,No,Month-to-month,Yes,Electronic check,106.3809875301513,4906.141202071999,No
+445,Female,0,No,No,61,Yes,Yes,Fiber optic,No,No,No,No internet service,Yes,No,Month-to-month,Yes,Bank transfer (automatic),32.328639932605,149.0727312060174,No
+446,Male,0,No,Yes,36,No,No,Fiber optic,No,No,No,No internet service,No internet service,Yes,One year,No,Bank transfer (automatic),104.57884667186873,2755.0109124534547,No
+447,Male,0,Yes,No,24,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,No,One year,Yes,Electronic check,52.42498956386151,1741.426776590531,No
+448,Female,1,Yes,Yes,24,Yes,No phone service,Fiber optic,No internet service,Yes,No internet service,No internet service,No,Yes,One year,No,Bank transfer (automatic),79.32377215654174,1421.098398166686,No
+449,Male,1,No,No,23,No,No,DSL,Yes,No,Yes,No,Yes,No internet service,Month-to-month,Yes,Electronic check,93.81309485802628,2221.655216789633,Yes
+450,Female,0,No,Yes,67,No,No,DSL,No internet service,No,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),86.30538637361207,3212.444894309693,No
+451,Female,0,No,No,34,No,No,DSL,No,Yes,No,No internet service,No,No,Month-to-month,No,Electronic check,94.04646509447302,994.0442506374848,No
+452,Female,0,Yes,No,57,No,Yes,No,No,Yes,Yes,No,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),64.08810976185801,4568.660522706854,No
+453,Female,0,No,Yes,12,No,No phone service,Fiber optic,No,Yes,No,Yes,Yes,No,Month-to-month,Yes,Mailed check,111.14244584895351,1367.9123016479025,Yes
+454,Female,1,No,No,53,Yes,No,Fiber optic,Yes,No internet service,No,No,Yes,No,One year,Yes,Mailed check,100.94984215615612,1661.6053240891756,No
+455,Male,0,Yes,Yes,23,No,No,Fiber optic,Yes,No,No,No,No internet service,No,Two year,Yes,Bank transfer (automatic),98.54210926478598,3839.380091160615,No
+456,Male,0,No,Yes,69,No,No,DSL,No,No internet service,Yes,Yes,No internet service,Yes,Month-to-month,Yes,Electronic check,65.82468419342918,130.91599291915367,No
+457,Female,0,Yes,Yes,53,Yes,No,DSL,No,Yes,No,No,No,No,One year,Yes,Bank transfer (automatic),23.757288584461016,2187.6716854032825,No
+458,Female,0,Yes,Yes,62,No,Yes,Fiber optic,No internet service,No internet service,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic),69.22564063789444,1808.7528249560883,No
+459,Male,0,Yes,Yes,10,No,Yes,Fiber optic,No,Yes,No,No,No,No internet service,Two year,No,Credit card (automatic),83.17121664716787,843.4928877784471,Yes
+460,Male,0,No,No,25,Yes,Yes,No,Yes,No,Yes,No,No,No internet service,Month-to-month,Yes,Electronic check,63.670792855104395,1600.919091111701,Yes
+461,Female,0,No,No,60,No,No,Fiber optic,No,No internet service,Yes,No internet service,No internet service,No,Two year,No,Bank transfer (automatic),118.25924720105878,204.79331984897365,No
+462,Male,0,Yes,Yes,54,No,No,Fiber optic,No,No,Yes,No,No,No,Two year,Yes,Bank transfer (automatic),100.76906200131714,802.9761948937569,No
+463,Female,0,No,No,70,No,No,Fiber optic,No internet service,No,Yes,No,No internet service,No internet service,Two year,No,Mailed check,90.98297922820647,752.3315385964513,No
+464,Male,0,No,Yes,57,Yes,No,No,No internet service,Yes,No internet service,No,No internet service,No,Month-to-month,No,Electronic check,87.71599579223208,4943.6219988566345,No
+465,Female,0,No,No,10,No,No,Fiber optic,No internet service,Yes,Yes,No,No internet service,Yes,One year,Yes,Credit card (automatic),78.70258819337626,159.7204916585282,No
+466,Male,0,No,No,40,Yes,No phone service,DSL,No,No,No,No internet service,Yes,No,Month-to-month,No,Credit card (automatic),92.0670323249132,877.0145989423912,No
+467,Female,0,Yes,No,1,No,No,Fiber optic,No,No,No internet service,No,Yes,No internet service,Month-to-month,No,Electronic check,82.4651506141378,116.01658522206986,Yes
+468,Male,0,No,No,19,Yes,Yes,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Yes,Credit card (automatic),72.43876039456448,1390.3706447685297,Yes
+469,Male,0,Yes,Yes,61,No,No,Fiber optic,No internet service,No,No,No,No,No,Two year,No,Electronic check,89.63459560952808,2280.80224700332,No
+470,Female,0,Yes,Yes,3,Yes,No,DSL,Yes,No,No internet service,No,Yes,Yes,Two year,Yes,Credit card (automatic),97.1253112379549,439.86661857953095,No
+471,Male,0,No,No,51,Yes,No phone service,No,Yes,Yes,No internet service,Yes,Yes,No internet service,Month-to-month,No,Credit card (automatic),99.24874221659796,3364.8227500827397,No
+472,Female,1,Yes,No,47,Yes,No,No,Yes,Yes,No,No internet service,No,No,One year,No,Electronic check,29.207004570890255,732.1247890222759,No
+473,Male,0,No,Yes,68,Yes,Yes,DSL,No,No internet service,No,No,No,No,Two year,No,Electronic check,25.564077268773794,3372.371304687949,No
+474,Female,0,No,No,38,Yes,No,No,No,Yes,No internet service,No,No,Yes,Month-to-month,No,Credit card (automatic),100.09858684847359,4896.923661140289,No
+475,Male,0,Yes,Yes,36,Yes,No,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),45.93840210382462,2683.2646601539163,No
+476,Female,0,Yes,Yes,41,No,No phone service,DSL,No internet service,Yes,No internet service,No,No,No,Month-to-month,Yes,Mailed check,78.19698075118143,1109.719039788171,No
+477,Male,0,Yes,Yes,69,No,No,DSL,No internet service,No,No,Yes,No,No internet service,One year,Yes,Bank transfer (automatic),64.37108552189862,3145.154566854011,No
+478,Female,0,Yes,No,23,Yes,No phone service,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,116.35242102390104,2702.8767131972513,Yes
+479,Male,0,No,Yes,58,Yes,Yes,No,Yes,Yes,No internet service,Yes,No,Yes,One year,Yes,Electronic check,24.02812581662715,2689.044304872698,No
+480,Female,0,No,No,50,Yes,Yes,DSL,No internet service,No,No internet service,Yes,No,No,Month-to-month,No,Bank transfer (automatic),102.71252422787957,2416.629383293984,No
+481,Female,0,No,Yes,16,Yes,Yes,DSL,No internet service,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,101.83646078255686,1634.6789525660422,Yes
+482,Female,0,Yes,No,62,No,No,DSL,No,No,Yes,No,No,Yes,Month-to-month,No,Credit card (automatic),72.38430787368449,2881.1295439146597,No
+483,Male,0,Yes,No,25,Yes,Yes,DSL,No,Yes,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic),114.43520834717502,4935.625633399146,No
+484,Female,0,Yes,No,27,No,No,DSL,No,No,No,Yes,No,No internet service,Month-to-month,Yes,Mailed check,37.31150259288449,4138.023934159478,No
+485,Male,0,No,Yes,51,No,No,Fiber optic,No internet service,Yes,No,No internet service,No,Yes,Month-to-month,Yes,Mailed check,45.79708396587985,1360.2569696694825,No
+486,Female,0,Yes,Yes,57,Yes,Yes,DSL,No,No internet service,No internet service,No internet service,No,No,Two year,Yes,Bank transfer (automatic),95.67390782356273, ,No
+487,Male,0,No,No,47,Yes,No phone service,No,No,No,No internet service,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),97.52352279579294,1110.786729454436,No
+488,Female,0,Yes,No,15,No,No,No,Yes,Yes,No,No,No internet service,Yes,One year,Yes,Credit card (automatic),63.04995985280092,1005.2502399616836,Yes
+489,Male,0,No,No,14,No,Yes,DSL,No internet service,No,Yes,No,Yes,Yes,Two year,No,Mailed check,77.57931223575639,1100.63798299597,Yes
+490,Male,1,No,Yes,22,Yes,No,No,No,No,No,No,No internet service,No,Two year,No,Mailed check,113.82545777151707,2394.091476058829,No
+491,Female,0,Yes,Yes,54,Yes,No,DSL,Yes,No,No,No internet service,No,Yes,Two year,Yes,Credit card (automatic),21.240971506015953,3963.5006816150694,No
+492,Male,0,Yes,Yes,21,Yes,No,DSL,No,No,No,Yes,Yes,No,One year,No,Credit card (automatic),37.2327902340725,1436.5578764174986,No
+493,Male,0,No,Yes,9,No,Yes,DSL,No,No,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),63.01295789524842,642.7898523697985,Yes
+494,Female,0,No,No,16,No,Yes,DSL,No,No,No,No,No,Yes,Two year,Yes,Credit card (automatic),53.52166848260083,3238.5460097181613,No
+495,Male,0,Yes,No,29,Yes,Yes,Fiber optic,No,Yes,No,No,No,Yes,Two year,No,Credit card (automatic),109.80100022248716,3206.046504079925,Yes
+496,Male,0,Yes,Yes,31,No,No,Fiber optic,No,No,No,No,Yes,No internet service,Two year,Yes,Bank transfer (automatic),98.49991744235835,2145.9127110660456,No
+497,Male,1,No,Yes,42,No,No,DSL,No internet service,No,No,No internet service,Yes,No,One year,Yes,Credit card (automatic),65.45835055752094,4633.658092903284,No
+498,Female,0,Yes,No,21,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,No internet service,One year,No,Mailed check,114.37778411442966,2481.7311243368417,Yes
+499,Male,1,No,Yes,59,Yes,No phone service,DSL,Yes,No,No,Yes,Yes,No,Month-to-month,No,Electronic check,38.63693888161713,3482.1449451148155,No
+500,Female,0,No,Yes,23,No,No phone service,Fiber optic,Yes,No,No,Yes,No internet service,No,One year,No,Bank transfer (automatic),66.73677635034446,1553.9340546805095,Yes
+501,Male,0,Yes,Yes,9,No,No,DSL,No,No,No,No internet service,No,No,Month-to-month,No,Mailed check,75.12413181226177,4616.1259812590015,No
+502,Male,0,Yes,Yes,15,Yes,No,DSL,No,No internet service,Yes,No,No,Yes,Month-to-month,No,Electronic check,86.41740276052177,1368.3976977779564,Yes
+503,Male,1,Yes,Yes,10,Yes,Yes,DSL,No internet service,No,No internet service,No,No,No,One year,No,Bank transfer (automatic),54.03315084392068,2943.1137193889563,No
+504,Female,0,Yes,Yes,17,Yes,No,DSL,No,No,No,Yes,Yes,No,Month-to-month,No,Credit card (automatic),79.6879287336172,4517.48656813065,No
+505,Male,1,Yes,No,68,Yes,No,Fiber optic,No,No,No,No internet service,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),112.48722554334101,4154.203546759571,No
+506,Male,0,No,Yes,26,Yes,No,No,No internet service,No internet service,No,No internet service,Yes,No,Two year,Yes,Credit card (automatic),115.91299691018556,3047.045387627344,Yes
+507,Female,0,No,Yes,52,No,Yes,DSL,No,Yes,No,No,No,No,Two year,Yes,Credit card (automatic),48.7905904397483,211.26299284126367,No
+508,Male,1,Yes,No,25,No,Yes,Fiber optic,No internet service,No,No,No,No,No internet service,One year,No,Credit card (automatic),93.56209777598849,1898.926070289789,No
+509,Female,0,Yes,No,21,No,Yes,Fiber optic,No,No,No internet service,Yes,Yes,No,One year,No,Electronic check,97.55190805238095,3177.853877399179,No
+510,Female,0,Yes,No,7,No,Yes,No,No,Yes,No,No,No,No,Two year,No,Bank transfer (automatic),68.71270120288023,539.3009079090624,Yes
+511,Male,0,No,Yes,63,Yes,No,DSL,No,Yes,No internet service,No,No internet service,No,Month-to-month,Yes,Credit card (automatic),77.07622847514801,1630.625716164327,No
+512,Female,1,Yes,No,51,Yes,No,Fiber optic,No,No,No,Yes,No,No internet service,One year,Yes,Mailed check,21.05079980995878,764.8983817733938,No
+513,Male,1,Yes,Yes,4,Yes,No,No,Yes,No,Yes,No,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),77.51421543937889,313.9230431896894,Yes
+514,Female,0,No,Yes,21,No,No,Fiber optic,No,No,Yes,No,No internet service,No,Month-to-month,No,Mailed check,78.25647901035936,1692.9105026529724,Yes
+515,Female,0,No,Yes,15,No,No,Fiber optic,No,No internet service,No,No,No,Yes,One year,Yes,Electronic check,31.687138622040184,1203.3524245545318,No
+516,Male,1,Yes,No,39,No,No,DSL,No internet service,Yes,No,No,No,No,One year,Yes,Electronic check,80.56248026461526,2024.8432239219212,No
+517,Female,0,Yes,No,70,Yes,Yes,DSL,No,Yes,No,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),118.35205210253017,3938.1825944106295,No
+518,Female,0,Yes,No,1,No,Yes,Fiber optic,No internet service,No,No internet service,No,No,No,Month-to-month,Yes,Electronic check,44.25394732657998,2464.8748367132453,No
+519,Female,1,No,No,23,Yes,Yes,Fiber optic,No,No,No,No,Yes,No internet service,One year,Yes,Electronic check,84.58108800512076,1121.6364419684162,No
+520,Female,0,Yes,No,39,Yes,Yes,DSL,No,No,No,Yes,No internet service,No internet service,One year,Yes,Bank transfer (automatic),50.365364573760104,628.6705542862395,No
+521,Female,0,Yes,Yes,18,Yes,Yes,Fiber optic,No,Yes,No internet service,No internet service,No,No,One year,No,Mailed check,61.80349873211991,1127.3317666483647,Yes
+522,Male,0,Yes,Yes,34,Yes,No,Fiber optic,No,No,No internet service,Yes,No,No internet service,Month-to-month,Yes,Credit card (automatic),79.3516892113864, ,No
+523,Female,1,No,Yes,41,Yes,No phone service,Fiber optic,No internet service,No,No,No,No,Yes,One year,No,Bank transfer (automatic),40.747732765647086,3281.449217087005,No
+524,Male,1,No,Yes,13,Yes,Yes,Fiber optic,No,No,No internet service,Yes,No,No internet service,Month-to-month,No,Bank transfer (automatic),46.21310504454283,1199.1369567090858,No
+525,Female,1,Yes,No,70,No,Yes,No,No,No,No internet service,Yes,No internet service,No,Month-to-month,Yes,Credit card (automatic),63.2480730418121,2211.697599162987,No
+526,Male,0,Yes,No,6,Yes,No phone service,DSL,Yes,No,No,No,No,No,One year,Yes,Mailed check,32.20435620298127,4283.39029855314,No
+527,Male,1,No,Yes,52,Yes,Yes,No,No,No,Yes,Yes,Yes,No internet service,One year,No,Credit card (automatic),27.873336826348165,929.3967438715526,No
+528,Female,1,No,No,3,No,No phone service,DSL,No,Yes,Yes,No,Yes,No internet service,Month-to-month,No,Credit card (automatic),88.00613957479561,2683.7988248803404,No
+529,Female,0,No,No,8,Yes,No,DSL,No,Yes,No,Yes,No internet service,Yes,Month-to-month,No,Mailed check,62.17639408139944,546.0431753760981,Yes
+530,Female,1,No,Yes,12,No,Yes,DSL,Yes,No,No,No,No,No,One year,No,Mailed check,117.16756962497477,1420.1467485883122,Yes
+531,Male,0,No,Yes,47,No,No,DSL,Yes,No,No internet service,Yes,No internet service,Yes,Month-to-month,No,Credit card (automatic),31.00582004376215,297.0244085089463,No
+532,Female,0,No,No,55,No,No phone service,DSL,Yes,No,No,Yes,Yes,No internet service,Month-to-month,Yes,Credit card (automatic),80.98655479010958,2801.563353996686,No
+533,Male,0,No,No,64,Yes,No,DSL,Yes,No,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic),64.33067933697404,152.70692501487568,No
+534,Male,0,No,Yes,65,Yes,Yes,No,No,No,No internet service,No internet service,Yes,Yes,Month-to-month,Yes,Mailed check,25.799865445702856,562.0582776300278,No
+535,Male,0,No,Yes,67,No,No,DSL,No internet service,No internet service,No internet service,No,No,No,Month-to-month,No,Electronic check,74.48019782759769,1770.443191750619,No
+536,Female,0,Yes,Yes,15,Yes,Yes,Fiber optic,No,No,No,No,No,No,Two year,Yes,Mailed check,28.280427471454576,265.42491751102557,No
+537,Female,0,Yes,No,32,Yes,No,DSL,No,Yes,Yes,Yes,Yes,No,One year,No,Credit card (automatic),102.77197477910082,2032.20387093683,No
+538,Male,0,Yes,Yes,68,No,No phone service,No,No,Yes,No,No internet service,No,Yes,One year,Yes,Credit card (automatic),83.19574653900288,695.3068696756104,No
+539,Male,0,No,Yes,18,No,Yes,Fiber optic,No,No,No,Yes,No,Yes,One year,Yes,Credit card (automatic),75.69675337604484,1781.8717989657619,No
+540,Female,0,Yes,No,43,Yes,No phone service,DSL,No internet service,No,No,Yes,Yes,No,One year,No,Credit card (automatic),33.346900446965904,3966.2404510958377,No
+541,Male,0,No,No,35,No,Yes,Fiber optic,Yes,Yes,No,No,No,Yes,Two year,No,Electronic check,48.7457113504083,3150.5035051594573,No
+542,Female,0,No,No,58,No,No,Fiber optic,No,No,No internet service,No,No,No,One year,Yes,Mailed check,69.28758971352994,2254.7353350481703,No
+543,Male,0,Yes,No,15,No,Yes,Fiber optic,No,Yes,No,No internet service,Yes,No,Month-to-month,Yes,Electronic check,94.26555653917524, ,Yes
+544,Female,0,No,No,14,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,Yes,One year,Yes,Electronic check,38.32307187421556,3114.7908136079286,No
+545,Male,1,Yes,Yes,15,Yes,No,Fiber optic,No,No,No,No internet service,No,No,Month-to-month,No,Credit card (automatic),78.39889928571708,1187.045571308985,Yes
+546,Female,0,Yes,Yes,17,Yes,No,Fiber optic,No,No,No,No,No,No,One year,No,Electronic check,82.72047964239508,1428.2433056941459,Yes
+547,Male,0,Yes,No,4,No,No phone service,Fiber optic,No,Yes,Yes,No,No internet service,No,One year,No,Credit card (automatic),68.28714545562435,3336.7802864250584,No
+548,Female,0,No,No,59,Yes,Yes,DSL,No,No internet service,No internet service,Yes,No,No,Two year,No,Credit card (automatic),38.443350559680304,4564.6964942139875,No
+549,Female,1,Yes,No,29,No,No,No,Yes,No,Yes,No,Yes,No,One year,Yes,Credit card (automatic),69.21655058552058,2329.9375120140858,No
+550,Male,0,No,No,6,Yes,No,Fiber optic,No,Yes,No,No internet service,No internet service,No,Month-to-month,No,Electronic check,53.848585856926874,252.92975751016445,No
+551,Male,1,Yes,No,49,Yes,No,Fiber optic,No,Yes,Yes,No,No internet service,No internet service,Month-to-month,No,Credit card (automatic),65.50896661064078,4407.473701221778,No
+552,Female,0,Yes,Yes,40,No,No,DSL,No,No,No,No,No,Yes,Month-to-month,No,Electronic check,54.7457750578594,381.5201423116917,No
+553,Male,1,Yes,Yes,65,Yes,Yes,Fiber optic,Yes,No internet service,No,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,82.84678497868,4344.190551372856,No
+554,Female,0,No,Yes,69,No,No,No,No,No internet service,No,No,No,No,Month-to-month,No,Credit card (automatic),24.289701099357167,1989.5058974535086,No
+555,Male,1,No,Yes,27,Yes,Yes,DSL,No,No,Yes,No,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),37.09052899442736,1858.702966184294,No
+556,Female,0,No,No,6,Yes,Yes,Fiber optic,No,No internet service,No,No,No,No,Month-to-month,No,Bank transfer (automatic),63.27508691109996,2736.847028309436,No
+557,Female,0,Yes,Yes,13,No,Yes,Fiber optic,No internet service,Yes,No,Yes,No,No,Two year,Yes,Bank transfer (automatic),55.62967155518567,4787.569846348883,No
+558,Female,0,Yes,No,2,No,No,No,No internet service,Yes,No,Yes,Yes,No internet service,Month-to-month,No,Bank transfer (automatic),102.89057573070144,265.28904501178835,Yes
+559,Female,0,No,No,62,No,Yes,Fiber optic,No,No internet service,Yes,No,No internet service,Yes,Month-to-month,No,Bank transfer (automatic),100.37606948804797,2378.133937108598,No
+560,Female,0,No,No,12,Yes,Yes,DSL,No,No,No,No,No internet service,Yes,Month-to-month,No,Electronic check,81.99103221327722,1081.5584502803408,Yes
+561,Female,1,No,Yes,43,Yes,Yes,No,No,No,Yes,No,No,Yes,One year,No,Mailed check,44.866878349757,2923.1247990998913,No
+562,Male,1,No,No,20,Yes,No,Fiber optic,No,No,No,Yes,No,No internet service,Month-to-month,Yes,Electronic check,103.63910602863055,3482.6348163626785,No
+563,Male,0,No,Yes,68,No,Yes,DSL,Yes,No internet service,No,No internet service,Yes,No,One year,Yes,Credit card (automatic),65.87898652903579,4155.17092730738,No
+564,Male,0,No,Yes,3,No,Yes,DSL,Yes,No,No,Yes,Yes,No,Month-to-month,No,Mailed check,73.6656241855973,265.9153493959891,Yes
+565,Female,0,Yes,No,7,No,Yes,Fiber optic,No internet service,No internet service,No,No,Yes,No,One year,Yes,Mailed check,66.11024049598797,531.489052732866,Yes
+566,Female,0,No,No,2,Yes,No phone service,DSL,No,No,No internet service,No,No,No,Two year,Yes,Mailed check,102.48017914341673,4798.6790857576425,No
+567,Female,0,Yes,No,6,Yes,No,DSL,No,Yes,No,Yes,No internet service,No,Month-to-month,No,Mailed check,103.73598070308222,676.3583513229308,Yes
+568,Female,0,Yes,Yes,57,No,Yes,No,No,No internet service,Yes,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),36.819078442825464,105.54340538843942,No
+569,Male,0,No,No,72,Yes,No,DSL,No,Yes,No,No,Yes,No internet service,Month-to-month,Yes,Credit card (automatic),34.384267394785866,1047.128643115713,No
+570,Male,0,No,Yes,7,No,Yes,Fiber optic,Yes,No internet service,No internet service,No internet service,No,Yes,One year,No,Mailed check,70.33779529442393,4969.161709604596,No
+571,Female,0,Yes,No,56,Yes,No,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,No,Mailed check,83.86437600345539,2489.484125702455,No
+572,Male,0,No,No,67,Yes,No,Fiber optic,Yes,No,No,No,No internet service,No,One year,Yes,Bank transfer (automatic),37.10600925333516,2885.6867196359203,No
+573,Male,0,No,Yes,16,No,No phone service,Fiber optic,No,No,No internet service,No,No,No,One year,No,Electronic check,106.04306680885426,873.77991833614,No
+574,Female,0,Yes,Yes,14,Yes,No,DSL,No,Yes,No internet service,Yes,Yes,No,One year,No,Electronic check,70.83390100051348,1041.5104074366325,Yes
+575,Male,1,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,No,Electronic check,61.09418332206475,1194.7582832631088,No
+576,Female,0,Yes,Yes,12,No,Yes,DSL,No,No internet service,Yes,No internet service,Yes,Yes,Month-to-month,Yes,Credit card (automatic),80.20536729270452,988.7557685967059,No
+577,Male,0,No,Yes,53,No,Yes,No,Yes,No internet service,No internet service,No,No,No,One year,No,Electronic check,83.49537129722893,1179.2058964356245,No
+578,Female,0,Yes,Yes,23,Yes,No,No,No,No,Yes,No internet service,Yes,No,Two year,No,Mailed check,64.17889619557785,1482.5850321822757,Yes
+579,Female,0,No,No,27,No,Yes,Fiber optic,No internet service,No internet service,No,Yes,No,Yes,Two year,Yes,Bank transfer (automatic),85.61726672978861,2326.0959419318206,Yes
+580,Female,1,Yes,No,12,Yes,Yes,Fiber optic,No,No internet service,No,No,No,No,Two year,Yes,Bank transfer (automatic),56.391957680447554,3854.5521527268616,No
+581,Female,0,Yes,Yes,17,No,No,DSL,No internet service,No,No,No,Yes,No,One year,Yes,Electronic check,26.15426469098962,1916.3299730120511,No
+582,Male,0,Yes,No,6,Yes,No phone service,Fiber optic,No internet service,Yes,No,No,Yes,No,One year,Yes,Bank transfer (automatic),105.23231747755152,4550.426223906279,No
+583,Female,0,No,Yes,5,Yes,Yes,Fiber optic,No,No internet service,No,No,No,Yes,One year,Yes,Mailed check,119.30186792123122,3957.5693640799796,No
+584,Female,1,No,No,57,No,Yes,DSL,No,No,No internet service,No,No,No internet service,Month-to-month,No,Electronic check,101.63585092160902,3765.45694441124,No
+585,Female,1,Yes,No,28,Yes,Yes,Fiber optic,No internet service,No internet service,Yes,No,No internet service,No,One year,Yes,Mailed check,105.18824898598457,4856.154404181111,No
+586,Male,0,Yes,Yes,69,Yes,No phone service,DSL,No,No internet service,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),82.5935114219451,1862.6743124270758,No
+587,Female,0,Yes,Yes,59,No,Yes,Fiber optic,No,No internet service,No,No,Yes,No,Month-to-month,Yes,Mailed check,112.23255782209328,3074.3195516396117,No
+588,Male,0,No,Yes,33,No,No,DSL,No internet service,No,No internet service,No internet service,Yes,No internet service,One year,No,Mailed check,23.573855172746754,4554.15200993722,No
+589,Female,1,Yes,No,62,Yes,No,Fiber optic,No,No,Yes,No,No,No,Month-to-month,No,Mailed check,96.6723862954201,3964.9002687704647,No
+590,Male,0,No,Yes,50,No,No,DSL,Yes,No,Yes,No,No,No internet service,Month-to-month,Yes,Mailed check,87.07102283340755,2838.725843216794,No
+591,Male,1,Yes,No,5,No,No,DSL,No,No,Yes,Yes,No internet service,Yes,Month-to-month,Yes,Credit card (automatic),62.37425770868123,400.17706146666285,Yes
+592,Female,0,Yes,Yes,69,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,No internet service,Two year,Yes,Electronic check,74.39735789764794,3280.9810258005828,No
+593,Male,0,Yes,No,4,Yes,No,No,No,No,No internet service,No,Yes,No,One year,Yes,Mailed check,117.8998835005732,512.6159655064731,Yes
+594,Female,0,Yes,No,15,No,Yes,Fiber optic,No,No,No,No,No,Yes,One year,Yes,Electronic check,97.63757805449038,1525.9969184758347,Yes
+595,Female,0,Yes,Yes,39,No,Yes,DSL,No,No internet service,No,No,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),27.753141160917252,4417.152960545857,No
+596,Female,0,Yes,No,68,No,No,DSL,No,Yes,No,No,No,No internet service,Month-to-month,No,Mailed check,100.5278785328412,1749.0805447487792,No
+597,Male,0,No,No,33,Yes,Yes,No,No,No,No,Yes,No,No,Month-to-month,No,Mailed check,33.94034420115047,1968.0254729106198,No
+598,Male,0,Yes,Yes,13,Yes,No,Fiber optic,No,Yes,Yes,No,No internet service,No,Month-to-month,No,Bank transfer (automatic),61.866461346187265,3378.387666542232,No
+599,Female,0,No,No,54,Yes,No,DSL,No,Yes,No,No,No,Yes,One year,No,Electronic check,108.1288007501636,2469.5537731041427,No
+600,Female,0,Yes,Yes,7,Yes,Yes,No,No,Yes,No,No,No,No,Month-to-month,No,Credit card (automatic),76.05316054954963,491.94132758178944,No
+601,Male,0,Yes,Yes,14,Yes,No,No,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,57.95909137547343,1967.836005908412,No
+602,Female,1,No,Yes,19,Yes,No,No,No,Yes,No,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),24.820224204583678,517.6072837942539,No
+603,Female,1,Yes,Yes,7,Yes,No,No,No internet service,No,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic),69.16180862679364,536.9559836590513,Yes
+604,Female,1,No,No,20,No,No phone service,No,Yes,Yes,Yes,Yes,No,No internet service,Month-to-month,No,Mailed check,118.6546765306784,136.6800194774529,No
+605,Male,1,No,No,29,No,Yes,DSL,No,No internet service,Yes,Yes,Yes,No,One year,Yes,Electronic check,111.17963987583829,947.4997533490779,No
+606,Male,0,Yes,No,3,Yes,No,DSL,No,No internet service,No,Yes,No internet service,Yes,One year,Yes,Electronic check,70.34724518690766,248.92997351584646,Yes
+607,Male,0,No,Yes,63,Yes,No,Fiber optic,No internet service,No internet service,Yes,No,No internet service,No,Two year,Yes,Mailed check,30.529285825594503,2714.1812469748584,No
+608,Female,0,No,No,13,Yes,No phone service,Fiber optic,Yes,No internet service,No internet service,No,No,No internet service,One year,Yes,Bank transfer (automatic),94.18970881637073,1263.2478688739125,Yes
+609,Female,0,Yes,No,10,No,Yes,Fiber optic,No,No internet service,Yes,No,Yes,No,Month-to-month,No,Mailed check,81.39394544026761,869.4859549935434,Yes
+610,Female,0,No,Yes,62,Yes,No,Fiber optic,Yes,No internet service,No,No,Yes,No,One year,No,Credit card (automatic),55.54616402556453,3542.737529753491,No
+611,Male,1,Yes,Yes,29,No,Yes,Fiber optic,No,No,No internet service,No,No,No internet service,One year,Yes,Credit card (automatic),43.55172277915355,1820.5016019635823,No
+612,Female,0,Yes,No,17,No,No,Fiber optic,Yes,Yes,No internet service,Yes,No,No,Month-to-month,Yes,Electronic check,44.44394459716932,3770.5724281579733,No
+613,Female,0,Yes,Yes,66,No,No,DSL,No,No,No internet service,No internet service,No,Yes,One year,No,Credit card (automatic),81.67299353754056,3121.320292954813,No
+614,Female,0,Yes,Yes,6,No,No,DSL,No,Yes,No,No,No,No,Two year,No,Bank transfer (automatic),51.870265596138346,2325.980365710563,No
+615,Female,0,No,Yes,58,No,No,Fiber optic,No internet service,No,No,No,No,No internet service,Month-to-month,No,Credit card (automatic),87.71628764724731,1009.1555347115676,No
+616,Male,0,Yes,Yes,69,Yes,No,Fiber optic,No,No,No,Yes,No,No,One year,Yes,Mailed check,114.78896591461805,1552.5274945866297,No
+617,Male,0,Yes,No,23,Yes,No,DSL,Yes,No internet service,Yes,Yes,No,Yes,Two year,No,Bank transfer (automatic),106.45600465126282,2462.602287126619,Yes
+618,Female,1,No,Yes,62,No,Yes,Fiber optic,No,No internet service,Yes,No,No,No,One year,Yes,Electronic check,95.16566772103712,2158.9788056046364,No
+619,Male,0,Yes,Yes,41,Yes,No phone service,Fiber optic,No internet service,No,No internet service,No,No,No,One year,Yes,Electronic check,95.15804152828379,4452.463455907807,No
+620,Male,0,Yes,Yes,69,No,Yes,Fiber optic,No,No,No,Yes,Yes,No internet service,Month-to-month,Yes,Credit card (automatic),53.0702788399311,1212.4593441011473,No
+621,Female,1,No,Yes,41,No,No,DSL,No internet service,No internet service,No,No internet service,Yes,No,Month-to-month,No,Electronic check,21.49579945934355,411.7096286536979,No
+622,Female,1,No,Yes,49,Yes,No,Fiber optic,No internet service,No,No internet service,No internet service,No,No,One year,No,Mailed check,25.504796299421443,2967.275453702148,No
+623,Male,1,No,Yes,2,Yes,No,DSL,Yes,No,No,No,Yes,No internet service,One year,Yes,Bank transfer (automatic),92.748389137135,224.22268229971343,Yes
+624,Female,1,No,Yes,71,Yes,Yes,No,No,Yes,No,No internet service,No,No,Two year,No,Mailed check,88.9543183657598,1855.4581957269538,No
+625,Male,0,No,Yes,3,Yes,No,DSL,No,No,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,110.66831386482926,3256.171107597417,No
+626,Female,0,No,No,10,Yes,No phone service,Fiber optic,No,No,Yes,Yes,No internet service,No internet service,Month-to-month,No,Mailed check,115.87982621907463,1195.4924797768858,No
+627,Male,0,No,Yes,35,No,No,DSL,No,No internet service,No,Yes,No,No,Month-to-month,Yes,Mailed check,22.584866384007345,2814.436012279807,No
+628,Female,0,Yes,No,12,Yes,No,Fiber optic,No,No,No internet service,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),86.00003253149647,1076.6979473182316,Yes
+629,Male,0,No,Yes,24,Yes,No,Fiber optic,No internet service,Yes,No internet service,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic),52.249721835669376,4341.806413944585,No
+630,Male,0,No,Yes,38,Yes,No,DSL,Yes,Yes,No internet service,No internet service,No internet service,Yes,Month-to-month,No,Mailed check,104.29562282351154,570.3396927693636,No
+631,Male,0,No,Yes,28,No,No phone service,Fiber optic,No internet service,No,No,Yes,Yes,No internet service,Month-to-month,Yes,Mailed check,117.7788148839163,3396.3194391172688,Yes
+632,Female,0,Yes,Yes,26,Yes,No phone service,DSL,Yes,No internet service,No internet service,No,No,No,Month-to-month,No,Electronic check,26.28982576068592,3216.2399875825577,No
+633,Male,0,Yes,No,43,No,Yes,DSL,Yes,No,Yes,No internet service,No,No,Month-to-month,Yes,Electronic check,57.83554240626875,221.87819706357845,No
+634,Male,0,No,Yes,55,Yes,No,Fiber optic,No internet service,No,Yes,Yes,No,Yes,Two year,Yes,Bank transfer (automatic),105.8925388530693,3468.5452407465937,No
+635,Female,0,No,Yes,39,Yes,No,DSL,No,No,No,Yes,No,No,One year,Yes,Electronic check,42.082491587781604,2663.7677198789443,No
+636,Female,0,No,No,29,No,No,No,No,No,No,No,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),35.39573257518422,1478.403082139131,No
+637,Male,1,Yes,No,24,Yes,Yes,Fiber optic,Yes,No,No,No,No internet service,No,Two year,Yes,Bank transfer (automatic),83.44374337258134,2037.7953178705238,Yes
+638,Male,0,Yes,Yes,41,Yes,No,Fiber optic,No,No,No,Yes,Yes,No internet service,One year,Yes,Credit card (automatic),113.8337202621459,1485.751025864087,No
+639,Female,0,No,No,28,No,No,DSL,No,No,Yes,No,No internet service,No,Two year,Yes,Bank transfer (automatic),84.03665542784061,2417.484241567624,Yes
+640,Female,0,Yes,No,22,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,99.94634526364734,2212.5611457828886,Yes
+641,Female,1,No,No,19,No,No,Fiber optic,No,No,No,No internet service,No internet service,No,Month-to-month,No,Credit card (automatic),50.92077365293267,3554.503481846284,No
+642,Female,0,Yes,Yes,66,No,No,DSL,No internet service,No internet service,No,No internet service,Yes,No internet service,Two year,No,Electronic check,57.47043699671896,353.67041191509776,No
+643,Female,0,Yes,Yes,30,No,Yes,No,No,No internet service,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),66.910297495149,4526.336341337003,No
+644,Male,0,No,Yes,53,No,Yes,DSL,No internet service,No,No,No,No internet service,No,Two year,Yes,Bank transfer (automatic),62.67909701745195,3960.7737634008768,No
+645,Female,0,No,No,34,No,Yes,No,No,No,No,No,No internet service,No,Two year,Yes,Mailed check,71.49737849821052,1183.6741424944212,No
+646,Male,1,No,Yes,22,Yes,No,DSL,No,No,No,No internet service,No,Yes,Two year,No,Bank transfer (automatic),78.23617157400163,1991.6284975681006,No
+647,Male,0,No,No,67,Yes,No,No,Yes,No internet service,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic),66.55955048379242,1379.7261805147573,No
+648,Male,0,Yes,Yes,6,Yes,No,Fiber optic,No,No,No,No,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),90.15635404895175,4922.859369196279,No
+649,Female,1,Yes,Yes,27,No,No,DSL,No internet service,No,No internet service,No,Yes,Yes,Month-to-month,Yes,Mailed check,91.8601662842142,4278.272401787519,No
+650,Male,1,Yes,No,12,No,No,DSL,Yes,No,Yes,No internet service,No,Yes,Two year,No,Bank transfer (automatic),108.5687150473301,1309.372718750983,Yes
+651,Male,0,No,Yes,48,No,Yes,Fiber optic,Yes,No internet service,No,Yes,No internet service,Yes,Month-to-month,No,Bank transfer (automatic),34.246314808710856,3954.432470058378,No
+652,Female,1,Yes,No,70,No,No,No,No,Yes,No,Yes,No,No,One year,No,Bank transfer (automatic),84.06389213201227,2308.9237932977253,No
+653,Male,0,No,No,59,Yes,No,DSL,Yes,No,No,Yes,No,No,Month-to-month,Yes,Mailed check,97.2956712350709,1066.8995365826909,No
+654,Male,0,Yes,Yes,59,Yes,No,DSL,No internet service,No,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,83.81095212039497,1079.9967767031824,No
+655,Female,0,No,No,19,No,No,Fiber optic,No internet service,Yes,Yes,No,No,No,Month-to-month,No,Bank transfer (automatic),97.57289945151271,1941.0392909788645,Yes
+656,Male,0,No,Yes,29,No,No phone service,Fiber optic,No,Yes,No,No,Yes,No,One year,Yes,Credit card (automatic),42.941199123460635,2755.9152740018153,No
+657,Male,0,Yes,Yes,68,Yes,Yes,Fiber optic,Yes,No internet service,No internet service,No,No internet service,No,Two year,No,Mailed check,84.51370408192582,4603.83428817503,No
+658,Male,1,No,No,65,No,No,Fiber optic,No,No internet service,No,Yes,No,No,Month-to-month,No,Credit card (automatic),53.48562145762119,4959.400446726543,No
+659,Female,1,No,Yes,26,No,Yes,DSL,No,No,No,Yes,No internet service,No,Two year,Yes,Bank transfer (automatic),111.9558862813285,1472.1340101819858,No
+660,Female,0,Yes,No,10,No,Yes,No,No internet service,No internet service,No internet service,Yes,No internet service,No,One year,Yes,Mailed check,85.37200927599808,3501.70697446881,No
+661,Female,1,No,Yes,19,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,One year,Yes,Bank transfer (automatic),101.91661332326571,2009.4891433826172,Yes
+662,Male,0,No,Yes,59,Yes,No,DSL,No,No,No internet service,No,Yes,Yes,One year,Yes,Credit card (automatic),67.29269093639302,2470.23377853774,No
+663,Male,0,No,Yes,22,No,No phone service,Fiber optic,No,No,No,Yes,No,No,Month-to-month,No,Mailed check,104.65812758850444,3345.554786869605,No
+664,Female,0,Yes,Yes,51,Yes,No,Fiber optic,No internet service,No internet service,No,Yes,No,No,Month-to-month,No,Electronic check,53.54639511826475,1888.2469439513413,No
+665,Male,0,Yes,Yes,48,No,Yes,DSL,No,No,No internet service,No,No,No,One year,No,Electronic check,72.54405701523811,4725.199636712575,No
+666,Male,1,No,No,21,No,No,Fiber optic,No,Yes,No internet service,No,No,Yes,Month-to-month,No,Electronic check,87.96699732515225,3541.971895146368,No
+667,Female,1,Yes,No,22,Yes,Yes,DSL,Yes,No internet service,No internet service,No,No,Yes,Month-to-month,No,Bank transfer (automatic),95.45293388267417,3783.2954053626017,No
+668,Female,0,No,No,30,No,No,Fiber optic,No,No,Yes,No internet service,Yes,No internet service,Month-to-month,No,Mailed check,37.38921750647449,1249.989370280066,No
+669,Male,0,No,No,25,No,No,No,No,Yes,No internet service,Yes,No,No,One year,Yes,Credit card (automatic),76.51523046772891,884.4809173132162,No
+670,Male,0,No,No,21,Yes,No,DSL,No,No,No internet service,No,No,No,Month-to-month,No,Credit card (automatic),82.37589411399667,1761.643705153387,Yes
+671,Male,0,No,No,3,No,No,Fiber optic,No,No,No,No,No,No internet service,One year,Yes,Bank transfer (automatic),88.76981018869557,316.7672308558096,Yes
+672,Female,1,No,Yes,45,No,No,No,No,No internet service,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),85.61450425593583,4697.039753276645,No
+673,Female,0,Yes,Yes,68,No,Yes,No,No,No,Yes,No internet service,No,No,Two year,No,Credit card (automatic),118.36608041599857,2165.282638571339,No
+674,Female,0,No,No,7,Yes,Yes,Fiber optic,Yes,No,No internet service,Yes,Yes,No,Month-to-month,No,Mailed check,77.07352489761408,3882.0761228609713,No
+675,Female,0,Yes,No,6,No,Yes,Fiber optic,No,No,No,No,No,Yes,One year,Yes,Bank transfer (automatic),71.8221051880778,444.5070495736507,Yes
+676,Male,0,Yes,Yes,9,Yes,Yes,Fiber optic,No,No,No,No,No,No,One year,Yes,Mailed check,75.15874589482459,1511.3798352995457,No
+677,Female,0,No,Yes,2,No,Yes,No,Yes,Yes,No,No,Yes,No,One year,No,Credit card (automatic),100.81478944191142,272.3456082819089,Yes
+678,Female,0,No,Yes,1,No,No phone service,No,No,No,No,No,No,No,Month-to-month,No,Mailed check,60.17159196853878,4001.10056320757,No
+679,Female,0,Yes,No,24,No,Yes,DSL,No internet service,No internet service,No,No internet service,No,No,One year,Yes,Electronic check,73.28711642560256,1765.9238534232054,Yes
+680,Female,0,Yes,No,36,No,No,Fiber optic,No,Yes,No,No internet service,Yes,No,Month-to-month,No,Credit card (automatic),104.86277987209782,1560.5890351243868,No
+681,Female,1,Yes,No,13,Yes,No,Fiber optic,No,No,No internet service,No,Yes,Yes,Month-to-month,No,Electronic check,60.07540772362867,856.683606101293,Yes
+682,Male,0,No,Yes,27,Yes,Yes,Fiber optic,No,No,No,Yes,No internet service,Yes,One year,No,Credit card (automatic),116.02572718840507,3187.3782851139354,Yes
+683,Male,0,Yes,Yes,32,No,No,Fiber optic,No,No,No,No,No,Yes,One year,No,Electronic check,54.727723487626996,4647.729778831273,No
+684,Female,1,No,No,28,No,No phone service,Fiber optic,Yes,No,No,No,No internet service,Yes,One year,No,Mailed check,78.36091447287323,2221.990658249127,Yes
+685,Male,0,No,No,48,No,No,No,No internet service,No,Yes,Yes,No,No,Two year,Yes,Credit card (automatic),54.77650209146279,649.9562229898787,No
+686,Female,1,No,Yes,38,No,No phone service,DSL,Yes,No internet service,No,No,No,No,Month-to-month,No,Credit card (automatic),87.9804070959132,960.9478301781872,No
+687,Female,0,Yes,Yes,27,No,Yes,DSL,No,No,No,No internet service,No,Yes,Two year,No,Electronic check,71.79792254796014,2024.8013442010695,Yes
+688,Male,0,No,Yes,27,No,No phone service,Fiber optic,No,No,Yes,No,No,No internet service,Month-to-month,Yes,Mailed check,62.688669570916595,3703.9344991982603,No
+689,Male,0,No,Yes,54,No,No,DSL,No,Yes,No internet service,No,Yes,No internet service,One year,Yes,Credit card (automatic),58.6770234881682,3685.305168299681,No
+690,Female,0,No,No,50,No,No,DSL,No,No internet service,No,No internet service,No,No,One year,No,Bank transfer (automatic),96.55900637910602,408.86804032502,No
+691,Female,0,No,Yes,35,Yes,No,DSL,No,No,Yes,Yes,No,No,Month-to-month,No,Electronic check,108.37870622601443,4481.729246659288,No
+692,Female,0,No,Yes,9,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),76.08880385794656,783.4064217554045,Yes
+693,Male,0,Yes,Yes,13,Yes,No phone service,No,No,No,No,No,Yes,Yes,One year,No,Mailed check,79.82686185711886,1063.1841142623089,Yes
+694,Female,0,No,No,23,No,No,Fiber optic,No internet service,No,No internet service,No,Yes,No internet service,Month-to-month,No,Mailed check,88.47278558689042,2115.498683457073,Yes
+695,Female,0,No,No,4,No,Yes,Fiber optic,No internet service,Yes,No,No,No,Yes,Month-to-month,No,Mailed check,34.33501540537215,545.0612827649567,No
+696,Female,1,Yes,Yes,27,No,Yes,DSL,Yes,No internet service,No,Yes,No,No internet service,Month-to-month,Yes,Mailed check,36.809744776660985,2437.2684744585645,No
+697,Male,1,No,Yes,14,Yes,Yes,Fiber optic,No,No,No,No,No internet service,No,One year,No,Electronic check,64.16110026111579,973.2720352932668,Yes
+698,Female,1,Yes,Yes,19,No,Yes,Fiber optic,No internet service,No,No,Yes,Yes,No,Month-to-month,No,Credit card (automatic),33.058635756131025,2522.7498454523916,No
+699,Female,0,No,No,17,Yes,No phone service,Fiber optic,No,No,Yes,No internet service,Yes,No,Month-to-month,Yes,Electronic check,37.958122850913014,1298.6840819134768,No
+700,Male,0,Yes,No,43,No,No,DSL,No,No,Yes,No,No,No,Month-to-month,No,Electronic check,40.26882025783576,4559.77436990566,No
+701,Female,0,Yes,No,19,Yes,No,DSL,No internet service,No,No,No,No internet service,Yes,Month-to-month,No,Mailed check,63.16038937232705,1274.7664101847809,Yes
+702,Female,0,No,Yes,11,Yes,Yes,DSL,No internet service,No,Yes,Yes,Yes,No,Two year,No,Bank transfer (automatic),77.57464593228435,949.0446664035306,Yes
+703,Male,0,No,No,50,Yes,No,Fiber optic,No,No,Yes,Yes,No,No,Two year,No,Mailed check,119.04015345821996, ,No
+704,Female,0,No,Yes,14,No,No,No,No,No,No internet service,No,No,No,Month-to-month,Yes,Bank transfer (automatic),77.74596787182574,1137.1052594357595,Yes
+705,Male,0,Yes,Yes,39,Yes,No,No,No,No,Yes,Yes,Yes,Yes,One year,Yes,Electronic check,24.560272382608623,2543.9058831263023,No
+706,Male,0,Yes,Yes,23,No,No phone service,Fiber optic,No,Yes,No,No,No,No,One year,No,Mailed check,62.305880919672475,2306.0006291642067,No
+707,Female,0,Yes,No,52,No,No,Fiber optic,No,No internet service,No,No,Yes,No internet service,One year,No,Mailed check,105.93105792327724,424.91124421747065,No
+708,Female,0,No,Yes,47,No,Yes,No,Yes,No,No,No,No internet service,No,One year,No,Electronic check,33.467481799199646,113.05776951921443,No
+709,Female,0,Yes,No,63,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,104.76451466520427,3063.570357867556,No
+710,Female,1,Yes,No,69,No,Yes,Fiber optic,Yes,No internet service,Yes,No,No,No internet service,Month-to-month,Yes,Credit card (automatic),79.27006378378994,374.04854313084775,No
+711,Male,0,No,Yes,43,Yes,Yes,No,No,Yes,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),113.12985525961118,1932.8757383404427,No
+712,Female,0,Yes,Yes,48,No,No,DSL,No,No internet service,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),107.60391142644252,126.7986024780025,No
+713,Male,0,Yes,No,34,No,No,No,No,No internet service,No,No,No,No internet service,One year,No,Bank transfer (automatic),87.70343220587175,3095.3761198800703,No
+714,Female,0,No,Yes,40,No,No,No,No,No internet service,Yes,Yes,Yes,No,Month-to-month,No,Mailed check,85.78226598726955,2155.805044180456,No
+715,Female,0,Yes,No,61,No,No,Fiber optic,No internet service,No internet service,No internet service,No internet service,No,Yes,Month-to-month,No,Credit card (automatic),41.31642023919082,678.7528104421249,No
+716,Female,0,No,Yes,50,No,Yes,No,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,31.675296715800854,1517.0196538620694,No
+717,Male,0,No,No,67,Yes,No,Fiber optic,No,Yes,No,Yes,No,No,One year,Yes,Bank transfer (automatic),61.53934299687984,2869.8204599110263,No
+718,Female,0,No,No,62,Yes,No phone service,Fiber optic,No internet service,No,No,Yes,Yes,Yes,Two year,Yes,Mailed check,38.65800394931247,3300.7311716493864,No
+719,Female,0,No,No,16,No,No,DSL,No,No,Yes,No internet service,No,No internet service,One year,Yes,Bank transfer (automatic),67.0587736688541,1140.357182757331,Yes
+720,Female,0,No,No,10,Yes,Yes,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,84.28749565923205,925.2626929549009,Yes
+721,Female,1,Yes,Yes,20,Yes,Yes,DSL,No internet service,No,No,No,No internet service,No,One year,No,Bank transfer (automatic),77.04172009216694,1588.7880463476415,Yes
+722,Male,0,Yes,Yes,16,No,Yes,Fiber optic,Yes,No,No internet service,Yes,No,Yes,Month-to-month,No,Electronic check,61.56333316770421,1033.156450964468,Yes
+723,Female,0,No,No,10,Yes,Yes,DSL,No,No internet service,No internet service,No,No,No,Month-to-month,No,Electronic check,49.26376817221757,269.0091316381512,No
+724,Male,1,No,No,28,No,No,DSL,No,No internet service,No,No,No internet service,No internet service,Month-to-month,Yes,Electronic check,113.14324682526666,3199.8763865142014,Yes
+725,Male,0,Yes,Yes,19,Yes,Yes,DSL,No,No internet service,No,No internet service,No,No,One year,No,Bank transfer (automatic),71.05697496152865,3545.8469359605665,No
+726,Male,0,No,Yes,26,Yes,No,Fiber optic,No internet service,No,Yes,Yes,No internet service,No internet service,One year,No,Credit card (automatic),113.16114108261542,3020.2722394307143,Yes
+727,Male,0,No,Yes,2,Yes,Yes,No,No internet service,No internet service,No,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),72.55093517480844,213.72144831817255,Yes
+728,Male,0,No,Yes,63,No,Yes,No,No,No internet service,Yes,Yes,No,Yes,One year,Yes,Mailed check,77.88730435721895,2410.8914426381966,No
+729,Male,1,Yes,Yes,46,Yes,No phone service,Fiber optic,Yes,No,No,No internet service,No,No internet service,Month-to-month,Yes,Mailed check,72.21105470570441,4937.35527574802,No
+730,Female,0,Yes,Yes,3,Yes,Yes,No,Yes,No,No,No,No internet service,No internet service,Month-to-month,No,Credit card (automatic),20.882258893034116,3601.4943658687366,No
+731,Male,1,No,No,65,No,Yes,Fiber optic,No,No internet service,No,No,Yes,No internet service,Month-to-month,Yes,Credit card (automatic),68.57153793960072,3304.493009198548,No
+732,Male,0,No,Yes,8,No,No,Fiber optic,Yes,No internet service,No,No,No internet service,No,One year,No,Credit card (automatic),103.7670629455184,2873.7261876181055,No
+733,Male,0,Yes,Yes,51,Yes,Yes,Fiber optic,No,No,No internet service,No internet service,No,No,One year,No,Electronic check,41.96445430512427,4986.962598671033,No
+734,Female,0,Yes,No,6,No,No phone service,DSL,No,Yes,No,No internet service,No internet service,Yes,Two year,Yes,Credit card (automatic),55.1207568386413,4903.272895730158,No
+735,Female,0,No,Yes,25,Yes,No,No,No,No,No internet service,No,No,No internet service,One year,No,Credit card (automatic),69.77233368986087,1789.4223321966267,Yes
+736,Male,0,No,Yes,60,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,Two year,Yes,Credit card (automatic),117.69275142337952,2303.157569304595,No
+737,Female,1,Yes,Yes,28,No,No,Fiber optic,No,No internet service,No,Yes,No internet service,No,One year,Yes,Bank transfer (automatic),26.665179712804083,2337.468867373674,No
+738,Male,0,Yes,Yes,54,No,Yes,Fiber optic,Yes,No internet service,No,No internet service,No internet service,No,Two year,No,Mailed check,109.82211239095695,2170.2948321006597,No
+739,Male,1,Yes,Yes,37,No,Yes,DSL,No,Yes,Yes,No,No,Yes,One year,No,Mailed check,51.29877141804547,2680.421619631795,No
+740,Female,0,No,No,9,Yes,Yes,DSL,No,No,No internet service,No,Yes,No internet service,One year,No,Credit card (automatic),78.75564019858786,1404.2421256811351,No
+741,Male,1,Yes,Yes,56,No,No,Fiber optic,No,Yes,No,No,Yes,Yes,One year,Yes,Mailed check,87.93155399660034,4637.604476416412,No
+742,Female,0,No,No,16,Yes,Yes,DSL,No,No,No internet service,No internet service,No,No,One year,No,Bank transfer (automatic),92.8375658608189,1527.334719512976,Yes
+743,Female,0,Yes,No,2,No,No phone service,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Mailed check,64.37593777803355,4217.938668601116,No
+744,Male,1,Yes,Yes,61,Yes,Yes,Fiber optic,No internet service,No,No internet service,No,No,No,Month-to-month,Yes,Electronic check,52.54661002466423,2402.753189604719,No
+745,Male,0,Yes,No,14,No,No,Fiber optic,No,No,No,No internet service,No,No,Month-to-month,No,Bank transfer (automatic),97.84521017888585,1377.0919068213138,Yes
+746,Female,0,Yes,Yes,60,Yes,No phone service,Fiber optic,Yes,Yes,No,No,No,Yes,Month-to-month,No,Mailed check,103.31936543931808,1717.5657241590711,No
+747,Male,0,No,No,40,No,Yes,Fiber optic,No,No,No,Yes,Yes,No,One year,No,Mailed check,24.51677564974777,3142.7939457796397,No
+748,Male,0,No,No,36,Yes,No,Fiber optic,No,Yes,No,No internet service,No,No,Month-to-month,No,Bank transfer (automatic),85.32579594838668,2516.938654982051,No
+749,Male,1,Yes,Yes,37,No,No,Fiber optic,No,No,No,No internet service,No,No,Month-to-month,Yes,Mailed check,51.4077376419847,1867.2155698413687,No
+750,Female,0,No,Yes,21,No,No,Fiber optic,No internet service,Yes,Yes,No internet service,No,Yes,Month-to-month,No,Mailed check,117.45255344682437,2467.153737066153,Yes
+751,Female,0,Yes,Yes,63,Yes,No phone service,Fiber optic,No,No,No internet service,No,No,Yes,One year,Yes,Credit card (automatic),86.70860513355453,607.9228296070994,No
+752,Male,0,Yes,Yes,28,No,No,No,No internet service,No internet service,No,No,No,Yes,Month-to-month,No,Electronic check,82.64090739838875,2366.834803808069,Yes
+753,Female,0,Yes,Yes,11,Yes,No phone service,DSL,No internet service,No internet service,No internet service,No internet service,No,No,Month-to-month,No,Bank transfer (automatic),51.52562573748298,1012.1269126673768,No
+754,Female,0,Yes,No,58,Yes,No,Fiber optic,Yes,No internet service,No internet service,No,No internet service,Yes,Month-to-month,No,Credit card (automatic),71.29607482592392,4312.222701527078,No
+755,Female,0,No,No,57,No,No phone service,No,No,No internet service,No,No internet service,No,No internet service,Month-to-month,Yes,Mailed check,44.62371012062094,1304.673256342534,No
+756,Female,0,Yes,No,18,Yes,Yes,Fiber optic,No,Yes,No internet service,No internet service,No internet service,No,Two year,No,Bank transfer (automatic),97.0920205718735,1789.405655528883,Yes
+757,Female,0,Yes,No,7,No,No,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),51.38187803271616,869.5393996725026,No
+758,Male,0,No,No,61,No,Yes,Fiber optic,No,No,No internet service,No internet service,No,No internet service,One year,No,Electronic check,44.51530295515314,2054.3226638806414,No
+759,Male,0,Yes,No,54,Yes,Yes,DSL,No,No internet service,No,No,Yes,Yes,One year,No,Electronic check,95.18337110596511,4501.818118464353,No
+760,Male,0,Yes,No,68,No,No,DSL,Yes,No internet service,No,Yes,No,No internet service,Two year,Yes,Bank transfer (automatic),21.75924879939149,872.0189997896052,No
+761,Female,0,Yes,Yes,26,Yes,Yes,No,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,112.69086274825858,3009.5661074448994,Yes
+762,Female,0,No,Yes,55,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,No internet service,Month-to-month,No,Electronic check,57.53952206511732,1062.3263342519763,No
+763,Male,0,Yes,No,3,No,Yes,DSL,Yes,Yes,No,No,No,No internet service,Month-to-month,No,Mailed check,108.22379617913818,2107.957810034221,No
+764,Female,0,No,No,38,No,No,No,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,115.04418025483442,2726.0535776542665,No
+765,Male,0,Yes,Yes,1,Yes,No phone service,No,No,No,No,No,No,No,One year,No,Electronic check,91.64779669139499,2907.666770039252,No
+766,Male,0,Yes,Yes,6,Yes,Yes,Fiber optic,No,Yes,No internet service,No internet service,No,No,Month-to-month,Yes,Credit card (automatic),86.997227146851,576.2487685118182,Yes
+767,Male,0,No,Yes,7,No,Yes,DSL,Yes,No,No,No internet service,No,No,Month-to-month,No,Mailed check,67.34074506943956,565.0558198242995,Yes
+768,Female,0,Yes,Yes,5,No,Yes,No,No internet service,No,No,No,No internet service,Yes,Two year,Yes,Mailed check,61.40010516813331,1395.2550534852978,No
+769,Female,0,Yes,No,21,No,No,Fiber optic,No,No,No,No,No,Yes,One year,Yes,Bank transfer (automatic),49.88258318486679,2036.7690542999374,No
+770,Male,0,No,Yes,71,No,Yes,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,115.06880681396285,234.72738469656886,No
+771,Male,0,No,No,67,Yes,Yes,No,No,No internet service,No internet service,No internet service,No,No,Month-to-month,Yes,Credit card (automatic),31.53902290099238,3855.347033830307,No
+772,Male,1,No,No,47,No,No,Fiber optic,No,No,No,No,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),54.6393568050109,4193.642533855067,No
+773,Male,0,No,No,35,Yes,No phone service,DSL,No,No internet service,Yes,No,No,No,Two year,No,Mailed check,109.90889599605931,1036.2219792534504,No
+774,Female,0,No,Yes,68,Yes,No,Fiber optic,No,No internet service,No,No internet service,No,No,Two year,No,Electronic check,92.31414305874169,1047.147624916925,No
+775,Female,0,Yes,Yes,13,No,Yes,DSL,No,Yes,No,No,Yes,Yes,Two year,No,Credit card (automatic),82.64683714979846,1094.0229628334798,Yes
+776,Male,0,No,No,1,Yes,Yes,Fiber optic,Yes,Yes,No internet service,No internet service,No,Yes,Two year,No,Bank transfer (automatic),22.309967342424713,4853.399922822813,No
+777,Male,0,Yes,No,68,No,Yes,Fiber optic,Yes,No,No,No internet service,Yes,No,One year,No,Electronic check,71.65124626245746,4045.573512180284,No
+778,Female,1,Yes,No,12,Yes,No,DSL,No,Yes,No internet service,No internet service,No,No internet service,Month-to-month,No,Electronic check,68.42530562300217,1835.4808543848587,No
+779,Female,0,Yes,Yes,2,No,No,Fiber optic,No,No internet service,No,No,No internet service,No,Month-to-month,No,Electronic check,68.19401560219802,235.40306524290003,Yes
+780,Male,0,No,No,27,Yes,No,DSL,No,No,No internet service,No,No,No,One year,No,Credit card (automatic),50.23437618390089,1495.2364552217994,No
+781,Male,0,No,Yes,56,Yes,No,DSL,No internet service,No internet service,Yes,No internet service,No,No internet service,Two year,No,Mailed check,118.66387198136391,3006.3576431943175,No
+782,Male,0,Yes,No,23,No,Yes,Fiber optic,No,No,No internet service,No,No,No internet service,Month-to-month,Yes,Mailed check,47.19873229833814,3600.676641050866,No
+783,Female,0,No,No,25,No,Yes,DSL,No,No,No internet service,No,No,Yes,One year,Yes,Bank transfer (automatic),69.0040206440562,2264.4739660597666,No
+784,Female,0,No,No,21,Yes,Yes,Fiber optic,No,No,No internet service,Yes,No,Yes,Two year,No,Credit card (automatic),60.489309682306626,4374.291256793536,No
+785,Female,0,No,Yes,61,Yes,Yes,DSL,Yes,Yes,Yes,Yes,No,No,Month-to-month,Yes,Electronic check,37.02494259617421,2609.2780179831093,No
+786,Male,0,No,Yes,63,No,No,Fiber optic,No internet service,No,Yes,No,Yes,No,Two year,No,Bank transfer (automatic),40.261881912527855,764.0536819351634,No
+787,Male,0,Yes,No,52,Yes,No,No,No,No internet service,No,No,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),111.83027420097729,3130.342310396326,No
+788,Female,0,Yes,Yes,25,No,Yes,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,Yes,Mailed check,105.82797228559551,2338.0432812436225,No
+789,Female,0,No,No,55,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,39.90443058203524,4681.575722254543,No
+790,Male,0,Yes,Yes,46,No,No,No,No,Yes,Yes,No,Yes,No internet service,One year,No,Electronic check,107.56626239095135,1989.8749086327716,No
+791,Female,0,No,Yes,32,Yes,No,DSL,No internet service,No,No,No,No,No,One year,No,Credit card (automatic),40.91861300808425,2044.185408793015,No
+792,Female,0,No,Yes,55,No,No,DSL,Yes,No internet service,No,No,Yes,No internet service,Month-to-month,No,Credit card (automatic),82.65463217476972,3271.328279418971,No
+793,Male,0,Yes,No,5,No,Yes,Fiber optic,No internet service,No internet service,Yes,No,Yes,No,Two year,No,Credit card (automatic),28.12805233206938,2658.5817807158187,No
+794,Female,0,Yes,Yes,36,Yes,No,DSL,No,No,Yes,No,No,No,One year,Yes,Bank transfer (automatic),108.03696262591181,1903.5268938152524,No
+795,Male,1,Yes,Yes,49,No,No,No,No,No internet service,No,Yes,No,Yes,One year,No,Electronic check,25.150029946546695,4949.383357616443,No
+796,Male,0,No,No,58,Yes,No phone service,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,75.49428892511366,1545.8182744971134,No
+797,Male,0,Yes,No,39,No,No,Fiber optic,No internet service,No,Yes,No,No,No,Two year,No,Bank transfer (automatic),97.9711525180385,1423.7675203258914,No
+798,Male,0,No,No,15,No,Yes,Fiber optic,Yes,No,No,No,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),60.99836785211701,944.7674372129659,Yes
+799,Male,0,Yes,No,9,No,No,DSL,No,No internet service,No internet service,No,No,Yes,Month-to-month,Yes,Mailed check,60.44802675001885,66.69607057524976,No
+800,Male,0,Yes,Yes,6,Yes,Yes,Fiber optic,No internet service,Yes,No internet service,No,Yes,No internet service,Month-to-month,Yes,Mailed check,24.19501514900501,1046.2031464792926,No
+801,Male,0,No,Yes,35,No,Yes,DSL,No,No,No internet service,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic),88.27525773399591,2972.7111068967815,No
+802,Female,1,No,Yes,39,Yes,Yes,Fiber optic,Yes,No,No internet service,No internet service,Yes,No,Two year,No,Mailed check,50.744959496135195,854.130112831091,No
+803,Male,0,No,Yes,17,No,No,DSL,No,No,No,Yes,No internet service,Yes,Month-to-month,No,Mailed check,105.09318338094158,1850.8265148333376,Yes
+804,Male,0,No,Yes,41,Yes,Yes,No,No,No,No,No internet service,Yes,No internet service,Month-to-month,Yes,Mailed check,113.27322704203617,2347.7683309870736,No
+805,Female,0,No,No,5,Yes,No,No,No,No,No,No,No,Yes,Two year,No,Mailed check,50.585810799484236,3006.952171054727,No
+806,Female,1,No,Yes,42,Yes,Yes,DSL,No,Yes,No,No,Yes,No,One year,No,Credit card (automatic),24.86274716352777,843.848652270706,No
+807,Female,0,No,Yes,67,No,Yes,DSL,No,No,No,No,No internet service,Yes,One year,Yes,Bank transfer (automatic),87.56277676987004,1482.4215993160428,No
+808,Male,1,No,Yes,30,Yes,No,Fiber optic,Yes,No,No,Yes,No,No,Month-to-month,No,Electronic check,98.68411345141675,3092.392674263107,No
+809,Female,0,Yes,No,57,No,No phone service,DSL,No,No,No,No,No internet service,No,One year,No,Electronic check,115.7868559877576,2770.289197767668,No
+810,Male,1,No,No,29,Yes,No,No,No internet service,No,Yes,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),35.78008770256658,3932.601529933772,No
+811,Male,0,No,Yes,13,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,Two year,Yes,Electronic check,74.30542202972133,1016.1558577480424,Yes
+812,Male,1,Yes,No,7,Yes,No,Fiber optic,No,No internet service,Yes,No,Yes,No internet service,One year,No,Electronic check,60.12042275033844,456.800599377294,Yes
+813,Male,0,No,No,32,Yes,No,No,No,No,No,No,No internet service,No internet service,One year,Yes,Bank transfer (automatic),100.68713932688794,1490.328753456884,No
+814,Female,1,Yes,No,1,No,No,Fiber optic,No,Yes,Yes,Yes,No internet service,Yes,Month-to-month,Yes,Electronic check,112.3459414521087,126.27685977865336,Yes
+815,Female,0,Yes,No,3,Yes,No phone service,No,No,No,No,No internet service,Yes,Yes,Month-to-month,Yes,Electronic check,86.62733030945435,273.3654060735842,Yes
+816,Male,0,No,No,20,Yes,No,No,No,No internet service,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),74.3315927779935,1557.7824382976896,Yes
+817,Male,0,Yes,No,17,No,No,DSL,No,No internet service,No internet service,Yes,No,Yes,Month-to-month,No,Electronic check,32.40029946241425,2765.733897897017,No
+818,Male,0,No,No,66,Yes,No phone service,DSL,No,No,No,No,Yes,No internet service,Month-to-month,No,Mailed check,112.18536737859097,203.39070871824708,No
+819,Female,0,Yes,Yes,6,Yes,No,No,No,No,No,Yes,Yes,No,One year,Yes,Bank transfer (automatic),37.29315146394453,2530.993219304723,No
+820,Male,0,Yes,Yes,18,Yes,No,No,Yes,Yes,No,Yes,Yes,No,Month-to-month,No,Credit card (automatic),75.76739834132516,1401.577308441484,Yes
+821,Male,0,Yes,No,22,Yes,No,DSL,Yes,Yes,No,No,Yes,No internet service,One year,Yes,Electronic check,78.43514169821128,410.52200850044414,No
+822,Female,0,No,Yes,33,No,Yes,No,Yes,No,No,No,Yes,No,Month-to-month,No,Credit card (automatic),56.96054411952689,4696.618541264284,No
+823,Female,1,No,Yes,7,No,No,Fiber optic,No,No,No,No internet service,Yes,No,Month-to-month,Yes,Electronic check,74.43227359830301,617.1557126014153,Yes
+824,Male,0,Yes,No,32,Yes,No,DSL,No internet service,No,No,No,No,No,One year,No,Mailed check,86.85884185582796,4695.160564339107,No
+825,Female,1,Yes,Yes,42,No,No,No,No,No,No internet service,No internet service,No internet service,No,One year,No,Bank transfer (automatic),58.829777794853904,581.6221972711058,No
+826,Female,0,No,No,10,No,Yes,DSL,No,Yes,No internet service,No internet service,No,No,Month-to-month,No,Credit card (automatic),45.51153933380007,4752.0178423766965,No
+827,Male,0,No,No,36,Yes,Yes,No,Yes,No,No,No internet service,No,Yes,Month-to-month,Yes,Bank transfer (automatic),59.91317024000309,590.5256421554662,No
+828,Female,0,Yes,No,34,No,Yes,DSL,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),100.7662077665546,2334.4042023341135,No
+829,Male,0,Yes,Yes,21,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,Yes,Month-to-month,No,Electronic check,71.67336967135631,1537.7056117491163,Yes
+830,Female,0,No,Yes,11,No,No,DSL,No,No,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,83.59502304538448,1201.905591924914,No
+831,Male,0,No,Yes,39,No,No,Fiber optic,No,No,No,No,No,No,One year,Yes,Credit card (automatic),98.21012254841064,222.18565525073353,No
+832,Male,0,No,Yes,47,No,No phone service,Fiber optic,Yes,No,No internet service,No,Yes,No,Month-to-month,Yes,Credit card (automatic),73.28248613126101,3975.8978413896934,No
+833,Male,0,No,No,19,Yes,Yes,DSL,Yes,No,No,Yes,No internet service,No,Month-to-month,No,Mailed check,82.48231420934378,2999.624006461599,No
+834,Female,1,No,No,15,No,Yes,Fiber optic,Yes,Yes,No internet service,No,Yes,Yes,Two year,No,Mailed check,118.80866567365598,2593.9099048621315,No
+835,Male,1,Yes,Yes,28,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,No,One year,No,Mailed check,63.84188647019115,219.99975254843096,No
+836,Female,0,No,No,24,Yes,No,DSL,No,No,Yes,No,No internet service,Yes,Month-to-month,Yes,Mailed check,26.625469695419994,3283.494780593883,No
+837,Male,0,Yes,No,72,No,Yes,No,Yes,Yes,No,Yes,No,No,One year,No,Mailed check,115.70069178193546,899.5355918285957,No
+838,Male,0,No,Yes,9,Yes,No,DSL,No,No,No internet service,No,No,No,Month-to-month,Yes,Bank transfer (automatic),99.30617209035476,4659.423567013242,No
+839,Female,0,Yes,No,47,No,No phone service,Fiber optic,No,Yes,No internet service,No,No internet service,Yes,Two year,Yes,Electronic check,59.83103678635713,3444.348407824626,No
+840,Male,0,No,Yes,33,Yes,No,Fiber optic,No internet service,No,No,Yes,No,No,One year,No,Electronic check,118.23950536227687,3549.8177457674906,No
+841,Male,0,No,No,17,Yes,No,Fiber optic,No internet service,Yes,No,No,Yes,No,Month-to-month,No,Credit card (automatic),110.4735734744578,1976.4031212405787,Yes
+842,Female,0,Yes,Yes,19,No,No,DSL,No,Yes,No,No,No internet service,Yes,Month-to-month,No,Mailed check,57.21201960080287,4409.7314983807555,No
+843,Male,1,Yes,No,67,No,Yes,Fiber optic,Yes,No,No internet service,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),80.97313531899208,2711.776225376845,No
+844,Male,0,No,No,28,No,No,Fiber optic,No,No internet service,No internet service,Yes,No internet service,No internet service,One year,Yes,Bank transfer (automatic),70.21989806219217,1986.6994714009072,Yes
+845,Male,0,No,Yes,47,No,No,Fiber optic,No,Yes,No,No,Yes,Yes,One year,No,Credit card (automatic),89.85714851307327,1391.1900004197662,No
+846,Male,0,No,Yes,65,Yes,No,No,Yes,No,No,No,No,No internet service,Month-to-month,Yes,Mailed check,35.28503039505059,3789.535479836318,No
+847,Female,0,No,Yes,29,Yes,No,Fiber optic,No,No,Yes,No,No,No,Month-to-month,No,Electronic check,30.802531935815352,2894.106173117235,No
+848,Female,0,No,Yes,50,Yes,Yes,DSL,No internet service,No,No,Yes,No internet service,Yes,Month-to-month,No,Mailed check,73.48780075641557,289.67556376237906,No
+849,Male,1,Yes,No,13,No,Yes,DSL,No,No internet service,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),75.54936823944011,2056.4445026777703,No
+850,Female,0,Yes,No,1,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,No,Month-to-month,No,Mailed check,30.66550696296906,960.3568023611512,No
+851,Male,1,No,Yes,34,No,Yes,DSL,Yes,No internet service,No internet service,No internet service,No,No,One year,No,Electronic check,116.4176261131151,1827.9092599998426,No
+852,Female,0,Yes,No,48,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,One year,No,Electronic check,77.32866576070838,1947.590589612851,No
+853,Male,0,Yes,Yes,48,No,No,DSL,Yes,No,No internet service,No internet service,No,No internet service,Two year,Yes,Credit card (automatic),35.10349924969261,2400.8953474905047,No
+854,Male,0,Yes,Yes,12,Yes,Yes,DSL,No,No internet service,No,No,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),93.71128103276392,1134.8168110162724,Yes
+855,Male,0,No,No,16,Yes,No,DSL,No,No,No,No,No,Yes,One year,No,Mailed check,64.63921468033124,1065.4844082375955,Yes
+856,Male,1,Yes,No,61,No,No,DSL,Yes,No,No,No,No,No internet service,One year,No,Mailed check,72.32315278655318,243.0074532897256,No
+857,Male,1,No,Yes,24,Yes,No phone service,DSL,No internet service,No,Yes,No,Yes,No internet service,Two year,Yes,Credit card (automatic),116.97128257071601,2895.869260640043,Yes
+858,Male,0,Yes,Yes,39,No,Yes,DSL,No,No,No,No,No,No internet service,Month-to-month,Yes,Credit card (automatic),30.284897206180474,4748.460228140203,No
+859,Female,0,No,Yes,26,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,No,Credit card (automatic),63.07744122374848,1775.972380475585,No
+860,Male,0,Yes,No,17,Yes,No,Fiber optic,No,No,Yes,No,No,No,Month-to-month,No,Bank transfer (automatic),53.74147086864342,939.7471616243798,No
+861,Female,1,No,No,10,No,Yes,DSL,No,Yes,No,No,Yes,No,One year,Yes,Mailed check,96.19883426675531,1014.1735371170815,Yes
+862,Male,0,No,No,23,No,Yes,Fiber optic,No,No internet service,Yes,No,No,No,One year,No,Credit card (automatic),114.1891506721376,2639.9154760528854,Yes
+863,Female,0,Yes,No,16,Yes,No,DSL,No internet service,No internet service,No,No internet service,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),83.87266676852971,1362.212573256885,Yes
+864,Female,0,No,Yes,26,Yes,No,DSL,No,No,Yes,No,No,Yes,One year,No,Mailed check,105.52339332828451,3079.9424086292483,No
+865,Female,0,No,Yes,49,Yes,Yes,DSL,No internet service,No,No,No,Yes,Yes,One year,Yes,Electronic check,112.04619784452005,773.8496480346324,No
+866,Male,0,No,Yes,20,Yes,No,Fiber optic,No,Yes,No,No,No internet service,No internet service,Month-to-month,No,Credit card (automatic),108.64032340574468,2203.9325343298497,Yes
+867,Male,0,No,Yes,7,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),115.20773299454353,2156.826733973136,No
+868,Female,1,No,Yes,58,Yes,No phone service,DSL,No internet service,No internet service,No internet service,No internet service,No,No internet service,Month-to-month,No,Mailed check,104.21086221292752,1146.2694860077565,No
+869,Male,0,No,Yes,49,No,No,DSL,No,Yes,No,No internet service,Yes,No,Month-to-month,Yes,Mailed check,79.34860053966702,477.0173982623276,No
+870,Female,0,No,No,18,No,Yes,No,Yes,No,No,No,No,Yes,Two year,No,Credit card (automatic),111.21926876695866,2060.9635115865267,Yes
+871,Male,1,No,No,65,No,Yes,DSL,No,No internet service,Yes,No,No,No,Two year,Yes,Credit card (automatic),69.16877860337712,3108.966581894171,No
+872,Female,0,Yes,Yes,62,Yes,Yes,DSL,No,No internet service,No,No,No,No,Two year,Yes,Mailed check,107.26121748775853,3343.6196602999635,No
+873,Female,1,Yes,Yes,17,Yes,Yes,No,Yes,No,No internet service,No,Yes,No,One year,Yes,Bank transfer (automatic),50.139837741718246,4815.5477114164205,No
+874,Male,0,No,No,15,Yes,Yes,No,No internet service,No,No,No internet service,No,No internet service,One year,Yes,Electronic check,102.1769574707202,1565.892256048565,Yes
+875,Female,0,No,No,23,No,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,No internet service,One year,No,Mailed check,65.57684798722238,1582.9729119150475,Yes
+876,Male,1,Yes,No,3,No,No phone service,Fiber optic,Yes,No internet service,No,Yes,Yes,No,One year,No,Bank transfer (automatic),102.69946099050004,3290.645608832528,No
+877,Female,0,Yes,No,11,Yes,No,DSL,No internet service,No,No,Yes,No,Yes,One year,No,Credit card (automatic),60.96480518435436,732.2422126464276,Yes
+878,Female,0,Yes,Yes,32,Yes,No phone service,DSL,No,No,No,No,Yes,No internet service,One year,Yes,Mailed check,69.76453410463415,4446.561417948388,No
+879,Male,0,No,Yes,26,No,Yes,Fiber optic,Yes,Yes,No,No internet service,Yes,No,Month-to-month,No,Credit card (automatic),47.487142809215314,3487.674722669294,No
+880,Male,0,Yes,Yes,16,No,No,DSL,No,Yes,Yes,Yes,No internet service,Yes,One year,Yes,Electronic check,87.76131755426114,1776.1502135422254,No
+881,Male,0,No,Yes,25,No,No,Fiber optic,No,No,No internet service,No,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),23.84330974324698,4426.224198053485,No
+882,Female,0,No,Yes,54,Yes,No,No,Yes,No internet service,No,No,No,No internet service,One year,Yes,Electronic check,76.82278156666614,3349.7465112566974,No
+883,Male,1,Yes,No,28,Yes,Yes,No,No internet service,No internet service,Yes,No,Yes,No,Month-to-month,No,Credit card (automatic),59.842516873946366,3509.244911181386,No
+884,Female,0,No,Yes,56,Yes,Yes,DSL,No,No internet service,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic),117.78596338119685,4487.12994602583,No
+885,Female,0,No,No,65,No,No,Fiber optic,No,No,Yes,No internet service,No,No,Two year,No,Electronic check,70.7560249110526,2269.6602294468235,No
+886,Male,0,No,Yes,41,No,Yes,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,No,Credit card (automatic),75.22677524502677,3301.675324500795,No
+887,Male,0,No,Yes,51,Yes,No,No,No,No internet service,No,No,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),91.23626634428192,3736.210657107013,No
+888,Female,0,Yes,Yes,71,Yes,No,DSL,No,No,No,No,Yes,No internet service,Month-to-month,Yes,Credit card (automatic),68.45384811256467,2297.0032877473686,No
+889,Female,1,Yes,Yes,29,No,Yes,DSL,No,No,No internet service,No,No internet service,No,Two year,No,Mailed check,42.45686192767514,463.08797290207747,No
+890,Male,0,No,Yes,18,Yes,No,DSL,No,No,No internet service,No internet service,No,No,One year,Yes,Credit card (automatic),70.11358032337331,1349.4268195560537,Yes
+891,Male,0,No,No,66,No,Yes,DSL,No internet service,No internet service,No,No,No,No internet service,One year,Yes,Bank transfer (automatic),114.42688708907204,286.69094607964104,No
+892,Male,0,Yes,No,6,No,No,DSL,Yes,No,Yes,Yes,Yes,Yes,Two year,Yes,Mailed check,67.0858054180007,452.6110151439407,Yes
+893,Male,0,No,No,45,Yes,No phone service,Fiber optic,No,No internet service,No,No,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),87.9640954999673,4558.832282196538,No
+894,Male,0,Yes,Yes,15,No,Yes,Fiber optic,No internet service,Yes,No,No,Yes,No internet service,Month-to-month,No,Mailed check,117.8034188885685,1767.4965419315915,No
+895,Female,0,No,Yes,1,Yes,No phone service,DSL,Yes,No,No,No,No,Yes,Month-to-month,No,Credit card (automatic),103.50825985199063,136.62590126209741,Yes
+896,Female,1,No,No,23,No,Yes,Fiber optic,Yes,No,Yes,No,No internet service,Yes,One year,No,Bank transfer (automatic),93.42040924136056,2248.2965693316132,Yes
+897,Female,0,Yes,Yes,53,No,Yes,DSL,No,No,No,Yes,Yes,Yes,One year,No,Credit card (automatic),93.59964883305143,2833.2937424206925,No
+898,Female,0,Yes,Yes,46,Yes,No,No,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,113.6483248017075,4716.165728375127,No
+899,Male,0,Yes,No,30,No,No,No,Yes,No internet service,No,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),115.97521044003567,2585.799512936278,No
+900,Male,0,Yes,Yes,57,Yes,No,No,No,No,No internet service,No internet service,No,No,Month-to-month,Yes,Electronic check,116.89681303219957,608.0495765736465,No
+901,Male,0,No,No,18,Yes,No,No,No,No,No,Yes,No,No internet service,One year,Yes,Bank transfer (automatic),82.56416282025219,3157.526709895873,No
+902,Female,0,Yes,Yes,7,No,No phone service,DSL,No,No,Yes,No,No,No,Month-to-month,No,Credit card (automatic),91.55705187273635,676.46269528989,Yes
+903,Female,0,No,No,48,Yes,No,DSL,No,No,No,Yes,No,No,Month-to-month,No,Electronic check,33.315312895629994,1996.7541664643152,No
+904,Male,0,Yes,Yes,66,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,58.55480013404029,3621.494618509802,No
+905,Male,0,Yes,Yes,8,Yes,No,No,No,No,Yes,No,No,No,One year,Yes,Mailed check,114.2955454735619,1657.8729349389894,No
+906,Female,0,No,No,12,Yes,Yes,DSL,No internet service,No internet service,Yes,No,Yes,No,One year,Yes,Electronic check,75.17203801968843,944.9247202143123,Yes
+907,Female,1,Yes,Yes,6,Yes,Yes,DSL,No internet service,No,Yes,Yes,No internet service,No,Month-to-month,Yes,Electronic check,72.36596620628787,1738.3071898718415,No
+908,Male,1,Yes,Yes,57,Yes,Yes,No,No,No,Yes,Yes,No internet service,Yes,One year,No,Mailed check,73.70072865939241,1317.7301034230984,No
+909,Male,0,Yes,No,36,No,No,DSL,No,No,No,Yes,No,No,One year,Yes,Bank transfer (automatic),50.892034959496954,4401.947959163296,No
+910,Female,1,Yes,Yes,57,Yes,Yes,Fiber optic,No,No,No internet service,No,No,No internet service,Two year,No,Credit card (automatic),65.45078900704814,2764.9434348182112,No
+911,Male,0,No,No,20,No,No,Fiber optic,Yes,No internet service,No,No,No,No,Month-to-month,No,Bank transfer (automatic),69.2764522042225,1466.4417666202587,Yes
+912,Male,0,No,Yes,45,No,Yes,DSL,Yes,No,No,Yes,No,No,One year,Yes,Electronic check,60.24307256477919,4678.680103752983,No
+913,Male,0,Yes,Yes,4,Yes,Yes,DSL,No,No internet service,No,No,No,No,Month-to-month,Yes,Credit card (automatic),72.39287818613376,298.4351361338443,Yes
+914,Female,0,Yes,Yes,45,No,No,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic),74.08595788250777,1142.4669782950577,No
+915,Female,0,Yes,Yes,20,No,Yes,Fiber optic,No,Yes,Yes,No internet service,No,No,One year,No,Credit card (automatic),42.5336911454328,3092.479655234264,No
+916,Female,1,No,No,64,Yes,Yes,No,No internet service,No internet service,No,No internet service,Yes,Yes,Month-to-month,Yes,Electronic check,117.42875560126001,4358.276214880671,No
+917,Female,0,No,Yes,10,Yes,Yes,DSL,Yes,No,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic),84.0166204448688,878.8152150545395,Yes
+918,Female,0,No,No,3,Yes,Yes,DSL,Yes,Yes,Yes,Yes,No,No internet service,Month-to-month,Yes,Credit card (automatic),110.96649716091162,1261.5577962626458,No
+919,Female,0,No,Yes,54,No,No,Fiber optic,Yes,No,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic),42.555399660362426,3261.799227037848,No
+920,Female,1,Yes,Yes,64,No,No,Fiber optic,No,No internet service,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),38.92090053057764,3114.8388949649943,No
+921,Male,0,Yes,Yes,21,Yes,No phone service,DSL,No,No,No,No internet service,No,Yes,Month-to-month,No,Bank transfer (automatic),104.40859240565717,2201.151449862629,Yes
+922,Male,0,Yes,Yes,59,Yes,Yes,Fiber optic,No,No,Yes,No,No internet service,No,One year,Yes,Electronic check,97.93790783033207,931.7563551336641,No
+923,Male,0,No,No,55,No,No phone service,DSL,No,No,No,No,No,No internet service,One year,Yes,Mailed check,76.67645638523757,3513.1916016567316,No
+924,Male,0,Yes,No,62,No,Yes,DSL,No,No,No,No,No,No,Month-to-month,No,Credit card (automatic),42.97956836052594,185.484926061825,No
+925,Male,1,No,No,4,No,No,DSL,No internet service,No internet service,No,No,Yes,No,One year,No,Bank transfer (automatic),23.789436288399607,3496.0677381470496,No
+926,Male,1,No,No,60,No,No,Fiber optic,No internet service,Yes,Yes,No,Yes,Yes,Two year,No,Bank transfer (automatic),81.82888211910051,4804.164654495857,No
+927,Male,0,Yes,Yes,2,Yes,No,Fiber optic,No internet service,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic),75.2709969921882,164.4725806516522,Yes
+928,Female,1,Yes,No,2,No,Yes,Fiber optic,No,No internet service,Yes,Yes,No,No,Month-to-month,Yes,Credit card (automatic),54.31763870323312,1590.933875454094,No
+929,Female,0,Yes,No,62,No,No,Fiber optic,Yes,Yes,No,No,No,No internet service,One year,Yes,Electronic check,87.57847536712315,2935.2142815413285,No
+930,Male,1,No,Yes,49,No,No,No,Yes,No,No,No,No,No,One year,Yes,Mailed check,29.802344058293187,3675.355476993416,No
+931,Male,0,No,Yes,9,No,No,DSL,Yes,No,Yes,Yes,No,No,Month-to-month,No,Credit card (automatic),32.72514797839558,1754.638382502445,No
+932,Female,0,Yes,Yes,31,Yes,No,DSL,No,No,Yes,Yes,Yes,No,Month-to-month,No,Electronic check,26.166620730740412,3338.081936843681,No
+933,Male,0,Yes,Yes,61,Yes,No,DSL,No internet service,No,No,No,Yes,No,One year,Yes,Credit card (automatic),119.60791289068266,4501.430023054849,No
+934,Male,0,No,No,48,No,Yes,DSL,No,No,No,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),58.707676860158124,3646.4659967600965,No
+935,Female,0,Yes,No,25,No,No,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,No,Bank transfer (automatic),110.57951677346345,3569.5624521311083,No
+936,Male,0,No,Yes,36,Yes,No phone service,Fiber optic,No,No,No,Yes,Yes,No,Two year,No,Electronic check,49.35856384242821,1940.7547591622488,No
+937,Female,0,No,Yes,8,Yes,Yes,Fiber optic,No internet service,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic),95.32025651404958,4561.575078749094,No
+938,Male,0,Yes,Yes,58,No,Yes,DSL,No,Yes,No,No,No,No,Month-to-month,No,Bank transfer (automatic),41.90666163123789,1422.748562707335,No
+939,Female,0,Yes,No,45,No,Yes,DSL,No internet service,No,Yes,No,No,Yes,Month-to-month,No,Electronic check,69.83247096482503,1066.1377652675183,No
+940,Female,0,Yes,No,9,Yes,No,Fiber optic,No internet service,No internet service,No,No,Yes,No,One year,Yes,Bank transfer (automatic),101.9167800755232,917.7151032295095,Yes
+941,Female,1,Yes,Yes,39,Yes,Yes,DSL,No internet service,No,No,No internet service,No,No,Month-to-month,Yes,Bank transfer (automatic),101.63343988950827,3268.2732926555454,No
+942,Male,0,No,Yes,58,Yes,Yes,Fiber optic,No,No,No internet service,No,Yes,No internet service,Month-to-month,Yes,Mailed check,99.42807173626744,4315.306031662808,No
+943,Female,0,No,No,64,Yes,Yes,No,No,No,No,No internet service,No internet service,Yes,Two year,Yes,Electronic check,102.37344130385529,703.7899726192195,No
+944,Male,0,No,Yes,44,Yes,No,Fiber optic,Yes,No internet service,Yes,No internet service,No,No internet service,Two year,No,Electronic check,41.147228130587926,4078.320777437807,No
+945,Male,1,Yes,Yes,10,Yes,No,Fiber optic,Yes,No internet service,No,No internet service,No,Yes,Month-to-month,Yes,Bank transfer (automatic),89.49070922429061,895.8615215011437,Yes
+946,Male,0,No,No,20,No,Yes,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),113.12645091064758,2300.5578071632367,Yes
+947,Male,0,Yes,Yes,71,Yes,No,DSL,Yes,No,No,No,Yes,Yes,One year,Yes,Electronic check,109.05024873479125,3815.2073009112273,No
+948,Female,1,Yes,No,11,Yes,No,Fiber optic,No internet service,No,No internet service,No,Yes,No internet service,One year,Yes,Electronic check,73.974873653342,894.6399906815396,Yes
+949,Female,1,Yes,Yes,6,Yes,Yes,DSL,No,No,No,Yes,No internet service,Yes,Month-to-month,No,Credit card (automatic),113.14958933890483,889.4507040625314,No
+950,Male,0,Yes,Yes,29,Yes,Yes,DSL,No internet service,Yes,Yes,Yes,Yes,No,Two year,No,Electronic check,65.0795736306099,4320.860168937199,No
+951,Male,0,Yes,No,58,No,No,Fiber optic,No,No internet service,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic),86.97870031774188,2515.8347643111065,No
+952,Female,0,Yes,No,17,No,Yes,No,No,Yes,Yes,No,No internet service,No internet service,One year,Yes,Bank transfer (automatic),46.888311227933436,1267.389210551603,No
+953,Male,1,No,Yes,16,Yes,No,DSL,No internet service,No,No,No internet service,No,No internet service,Month-to-month,No,Mailed check,61.02981068313073,3459.2152701513023,No
+954,Female,0,Yes,No,25,No,No,Fiber optic,No,No,No,Yes,No,No,One year,No,Mailed check,87.05140095705653,2234.9854599855826,Yes
+955,Male,0,No,Yes,21,No,Yes,No,No,Yes,No,Yes,Yes,No internet service,Month-to-month,Yes,Credit card (automatic),71.27471418510093,3179.9970974240364,No
+956,Male,1,No,Yes,14,No,No,No,Yes,No internet service,No,No,No,No,One year,No,Bank transfer (automatic),65.79988602994027,984.6898088329282,Yes
+957,Female,0,Yes,No,3,No,No,Fiber optic,No,No internet service,No,No,No,No internet service,Two year,No,Bank transfer (automatic),80.10918855733924,292.2524894305064,Yes
+958,Male,0,Yes,Yes,62,No,Yes,DSL,No,No,No,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),76.44029255106,3773.7338316794308,No
+959,Female,0,Yes,Yes,42,No,No,No,No,No,No,No internet service,Yes,Yes,One year,No,Electronic check,108.66697566522082,384.1310829183182,No
+960,Male,0,No,No,25,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),90.41282664193218,2342.2999804653605,Yes
+961,Male,0,Yes,No,61,Yes,Yes,Fiber optic,No,No,No,No,No,No,Two year,Yes,Electronic check,84.73204734204323,2339.7867739147637,No
+962,Male,0,No,Yes,1,Yes,Yes,DSL,No,Yes,Yes,No internet service,No,No,Two year,No,Credit card (automatic),103.96441286014755,192.00228537876495,Yes
+963,Female,0,Yes,No,11,Yes,Yes,Fiber optic,No,No,Yes,No,No,No,One year,No,Mailed check,59.48569655282109,1728.8696756595061,No
+964,Male,0,Yes,No,7,Yes,Yes,DSL,No,No internet service,Yes,No,Yes,No,One year,No,Credit card (automatic),71.88462720351791,588.1664632391629,Yes
+965,Male,1,No,No,16,No,No,Fiber optic,No internet service,Yes,Yes,No internet service,Yes,No,Two year,No,Bank transfer (automatic),109.17917114831579,254.8517687136204,No
+966,Male,0,No,No,4,Yes,Yes,DSL,No,No internet service,No,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),73.08552770438796,373.5553213978557,Yes
+967,Male,1,Yes,Yes,59,Yes,No,DSL,No,Yes,No internet service,No,No,No internet service,Month-to-month,No,Credit card (automatic),41.54856219429847,1429.5395287989866,No
+968,Female,0,No,Yes,57,No,Yes,Fiber optic,No,No internet service,No,Yes,No internet service,No internet service,One year,Yes,Electronic check,79.36959788158558,2676.005195443238,No
+969,Female,1,No,Yes,40,No,No,No,No internet service,Yes,Yes,Yes,No,No internet service,Month-to-month,No,Electronic check,26.71970981027131,2804.038907404787,No
+970,Male,0,No,No,59,Yes,Yes,No,No,No,No,No internet service,No,No,Two year,Yes,Electronic check,91.45417014500052,2495.4360896910007,No
+971,Female,0,No,No,2,No,No,DSL,No,No,No,No,No internet service,No,One year,No,Mailed check,90.31385432874808,2078.9093858140295,No
+972,Male,0,No,No,10,No,No,Fiber optic,No,No internet service,Yes,No,Yes,No internet service,Month-to-month,No,Mailed check,55.49660309861551,1298.843366843538,No
+973,Male,1,Yes,No,44,No,Yes,Fiber optic,No,No,No internet service,No internet service,No,No internet service,Month-to-month,No,Bank transfer (automatic),109.26776533449016,2033.4374363842717,No
+974,Male,0,Yes,No,11,No,Yes,DSL,Yes,Yes,No,No internet service,Yes,No,Month-to-month,No,Credit card (automatic),70.21811415391275,736.8618286582918,No
+975,Female,0,No,No,2,Yes,Yes,DSL,No,No,No internet service,No internet service,Yes,No,One year,No,Credit card (automatic),84.57649506929368,620.5331836788822,No
+976,Female,0,Yes,No,7,No,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),97.89467043126297,703.5340003751692,Yes
+977,Female,1,Yes,Yes,12,Yes,No,No,No internet service,No,No,No,No,No,Month-to-month,Yes,Electronic check,61.734033516000004,4976.976542314737,No
+978,Female,0,No,Yes,23,Yes,Yes,Fiber optic,No,No internet service,Yes,Yes,No,Yes,One year,Yes,Mailed check,106.2417540269768,1666.1598902061723,No
+979,Female,0,Yes,No,16,No,Yes,Fiber optic,No,No,No,No,No,No,Two year,No,Credit card (automatic),82.9474670072587,1386.5470946526611,Yes
+980,Female,0,No,No,62,No,Yes,Fiber optic,Yes,No,Yes,No,No,No internet service,Two year,No,Bank transfer (automatic),59.05743775924688,1991.6976215500854,No
+981,Female,1,No,No,62,No,Yes,DSL,No internet service,Yes,No internet service,No,Yes,No,Two year,No,Electronic check,51.80765444281299,2223.099456438066,No
+982,Female,0,Yes,Yes,38,Yes,Yes,Fiber optic,No internet service,No,No,No,No,No,One year,Yes,Electronic check,35.11101848647801,3995.461271851036,No
+983,Female,0,No,Yes,67,No,No,Fiber optic,Yes,No,No internet service,No internet service,No,No,Month-to-month,Yes,Mailed check,48.97179181275355,513.5097208649106,No
+984,Male,0,No,No,38,No,Yes,DSL,Yes,No,No,No,No internet service,No internet service,Two year,No,Mailed check,43.27722835752167,952.4509517885156,No
+985,Female,0,No,No,67,No,Yes,No,No,Yes,No internet service,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),112.35936304613274,4870.509311627313,No
+986,Female,0,No,Yes,61,No,Yes,DSL,No,No,Yes,No,Yes,No,One year,No,Bank transfer (automatic),94.1078804542796,2554.2908328054386,No
+987,Female,0,No,Yes,10,No,Yes,No,No,No internet service,No,Yes,No,No,One year,No,Electronic check,88.92569203394086,947.4732399492457,Yes
+988,Female,0,Yes,Yes,45,Yes,Yes,Fiber optic,Yes,No,No,No,No internet service,No,Two year,Yes,Electronic check,96.33390532427097,284.53462862745,No
+989,Female,0,Yes,Yes,15,No,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),110.16809212672445,1705.315782275631,Yes
+990,Female,0,No,No,21,No,No,Fiber optic,No,No,No,Yes,No,No,Month-to-month,Yes,Electronic check,72.652471077114,4373.157193315652,No
+991,Female,0,No,Yes,13,No,No,Fiber optic,No,No,Yes,No,No internet service,No,One year,Yes,Bank transfer (automatic),45.03345637346731,2319.0755793782455,No
+992,Female,0,Yes,Yes,27,Yes,Yes,DSL,No,No,Yes,No,No internet service,No,Month-to-month,No,Mailed check,31.432207180851417,857.9493254257638,No
+993,Female,0,No,No,7,No,Yes,Fiber optic,No,No,No internet service,Yes,No,Yes,Two year,No,Bank transfer (automatic),108.37585283384885,4159.9088014942745,No
+994,Female,0,Yes,Yes,22,Yes,No,Fiber optic,No,No internet service,No,No,No,Yes,One year,Yes,Credit card (automatic),39.93405342625726,1656.7705310342699,No
+995,Female,0,No,Yes,53,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),102.23910929462824,2124.339073382322,No
+996,Male,0,No,Yes,16,No,No,DSL,Yes,No,No,No,No internet service,No internet service,Two year,Yes,Mailed check,89.94499806387151,1487.2012479516206,Yes
+997,Male,0,No,No,23,No,No,Fiber optic,No,Yes,No internet service,No,No,Yes,One year,Yes,Bank transfer (automatic),21.429077004070034,1799.3218493678896,No
+998,Female,0,No,Yes,70,No,Yes,DSL,No,No,Yes,No,No internet service,Yes,Month-to-month,No,Credit card (automatic),93.25328293010253,3161.9161371565506,No
+999,Female,0,No,No,33,Yes,Yes,Fiber optic,Yes,No,No internet service,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),79.6359758219368,4432.149416690792,No
+1000,Male,1,No,No,28,Yes,No,DSL,Yes,No,No internet service,No internet service,No,No,One year,No,Credit card (automatic),54.41718831678193,3996.9976804336634,No
